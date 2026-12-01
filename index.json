@@ -1,0 +1,2870 @@
+{
+  "providerId": "official",
+  "name": "PI-Desktop Official Plugins",
+  "homepage": "https://github.com/vastsa/pi-desktop-plugins",
+  "updatedAt": "2026-12-01T07:23:45Z",
+  "pluginCount": 136,
+  "categories": [
+    {
+      "id": "agents-workflow",
+      "label": {
+        "en": "Agents & Workflow",
+        "zh-CN": "智能体与工作流"
+      },
+      "count": 22,
+      "plugins": [
+        {
+          "id": "io.github.g1oow.sidebar-note",
+          "name": "PI·侧边栏笔记",
+          "description": "工作面板里的笔记：按项目隔离的笔记列表加一个全局收件箱，Markdown 编辑与预览，自动保存。",
+          "author": "G1oow",
+          "categories": [
+            "agents-workflow",
+            "productivity",
+            "writing"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 79,
+          "latestVersion": "0.1.2",
+          "permissions": [
+            "clipboard.write",
+            "ui.view"
+          ],
+          "package": "packages/io.github.g1oow.sidebar-note-0.1.2.piplug"
+        },
+        {
+          "id": "eskwisit.llm-council",
+          "name": "LLM Council",
+          "description": "A council of five advisors (Contrarian, First Principles, Expansionist, Outsider, Executor), cast from your own models, answers your question, reviews the answers anonymously, and a chairman delivers the verdict.",
+          "author": "Eskwisit",
+          "categories": [
+            "agents-workflow"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 94,
+          "latestVersion": "0.18.0",
+          "permissions": [
+            "agent.extension",
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "fs.read",
+            "fs.write"
+          ],
+          "package": "packages/eskwisit.llm-council-0.18.0.piplug"
+        },
+        {
+          "id": "corripo.computer-use",
+          "name": "PI Computer Use",
+          "description": "Linux desktop automation for PI-Desktop: screenshots, mouse, keyboard, and window inspection. On Wayland, text input is blocked while fcitx5 is active unless you explicitly opt in to temporary suspension. / PI-Desktop 的 Linux 桌面自动化工具：截图、鼠标、键盘与窗口检查。Wayland 下 fcitx5 运行时默认阻止文本注入；仅在明确启用时才会临时暂停输入法。",
+          "author": "Corripo",
+          "categories": [
+            "agents-workflow",
+            "desktop-system"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 128,
+          "latestVersion": "0.1.2",
+          "permissions": [
+            "agent.tool.register"
+          ],
+          "package": "packages/corripo.computer-use-0.1.2.piplug"
+        },
+        {
+          "id": "io.github.techd81.stop-that-shit",
+          "name": "Stop That Shit",
+          "description": "Task-boundary Guard and Skill for PI-Desktop: explicit read-only or change contracts, checked before every tool call, with a local audit panel.",
+          "author": "Techd81 (PI-Desktop port) / lennney (upstream)",
+          "categories": [
+            "agents-workflow"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 83,
+          "latestVersion": "0.2.7",
+          "permissions": [
+            "agent.extension",
+            "agent.prompt.inject",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/io.github.techd81.stop-that-shit-0.2.7.piplug"
+        },
+        {
+          "id": "io.github.ldzhouquan.fast-browser",
+          "name": "Jev Browser Use",
+          "description": "Jev-powered browser agent for PI-Desktop: observes the work-panel browser as a numbered list of real controls, asks Jev for one constrained decision per step (one TypeSafe request), and executes through the host-approved CDP surface until the goal is done, blocked, or out of steps. Tools: jev_observe, jev_act, jev_run, jev_wait, jev_cancel.",
+          "author": "ldzhouquan",
+          "categories": [
+            "agents-workflow",
+            "search-web"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 720,
+          "latestVersion": "0.2.1",
+          "permissions": [
+            "agent.complete",
+            "agent.tool.register",
+            "background.service",
+            "browser.cdp",
+            "bus.publish",
+            "models.list",
+            "net.fetch"
+          ],
+          "package": "packages/io.github.ldzhouquan.fast-browser-0.2.1.piplug"
+        },
+        {
+          "id": "eskwisit.world-model-hjepa",
+          "name": "World Model (H-JEPA)",
+          "description": "A hierarchical JEPA world model for agents and sub-agents: it learns in latent space what actions and intents do, imagines candidate plans and delegations before you commit, and flags surprising results so the agent replans. Also installs and runs the official H-JEPA world models from Hugging Face, on this computer's GPU or a remote NVIDIA GPU.",
+          "author": "Eskwisit",
+          "categories": [
+            "agents-workflow",
+            "ai-models"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 46,
+          "latestVersion": "0.10.1",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "fs.read",
+            "fs.write"
+          ],
+          "package": "packages/eskwisit.world-model-hjepa-0.10.1.piplug"
+        },
+        {
+          "id": "pi.agents-anywhere",
+          "name": "Agents Anywhere 远程助手",
+          "description": "基于 Agents Anywhere 平台实现手机端对 Pi Desktop 的远程查看、发问与控制。",
+          "author": "Anywhere-Labs & PI-Desktop",
+          "categories": [
+            "agents-workflow",
+            "integrations"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 1216,
+          "latestVersion": "1.0.3",
+          "permissions": [
+            "desktop.control",
+            "net.fetch",
+            "net.websocket",
+            "ui.view"
+          ],
+          "package": "packages/pi.agents-anywhere-1.0.3.piplug"
+        },
+        {
+          "id": "eskwisit.neural-radar",
+          "name": "Neural radar",
+          "description": "A live neural map of your PI-Desktop agents and their subagents, shown in the session's work panel.",
+          "author": "Eskwisit",
+          "categories": [
+            "agents-workflow"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 138,
+          "latestVersion": "0.45.3",
+          "permissions": [
+            "desktop.control",
+            "notify",
+            "ui.view"
+          ],
+          "package": "packages/eskwisit.neural-radar-0.45.3.piplug"
+        },
+        {
+          "id": "eskwisit.llm-superagent",
+          "name": "LLM Superagent",
+          "description": "An autonomous team for any LLM: your agent routes each request into a ticket and hands it to a worker sub-agent (code, research, analysis, review, docs) on the model from your list best suited to its type of task and requirements.",
+          "author": "Eskwisit",
+          "categories": [
+            "agents-workflow"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 237,
+          "latestVersion": "0.25.1",
+          "permissions": [
+            "agent.extension",
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "fs.delete",
+            "fs.read",
+            "fs.write",
+            "models.list"
+          ],
+          "package": "packages/eskwisit.llm-superagent-0.25.1.piplug"
+        },
+        {
+          "id": "io.github.linuxdazhao.side-questions",
+          "name": "Side Questions",
+          "description": "Fork from a completed assistant reply and ask follow-up questions in a separate work-panel conversation. Continue, stop, and reopen branches from the panel.",
+          "author": "",
+          "categories": [
+            "agents-workflow"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 90,
+          "latestVersion": "0.3.0",
+          "permissions": [
+            "desktop.control",
+            "ui.view"
+          ],
+          "package": "packages/io.github.linuxdazhao.side-questions-0.3.0.piplug"
+        },
+        {
+          "id": "pi.goal-x",
+          "name": "Goal X",
+          "description": "Persistent workspace goals, task evidence, and host-owned completion audits for PI-Desktop.",
+          "author": "Goal X contributors",
+          "categories": [
+            "agents-workflow",
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 159,
+          "latestVersion": "0.1.1",
+          "permissions": [
+            "agent.complete",
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "models.list",
+            "session.read",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/pi.goal-x-0.1.1.piplug"
+        },
+        {
+          "id": "pi.mobile-remote-control",
+          "name": "Pi-Desktop 机器人",
+          "description": "通过飞书、Telegram、微信等聊天工具接入 PI-Desktop Agent：发送任务、接收结果、回答问题和审阅计划。",
+          "author": "icedly",
+          "categories": [
+            "agents-workflow",
+            "integrations"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 327,
+          "latestVersion": "1.0.0",
+          "permissions": [
+            "agent.extension",
+            "agent.tool.register",
+            "background.service",
+            "clipboard.write",
+            "desktop.control",
+            "shell.openExternal",
+            "ui.panel"
+          ],
+          "package": "packages/pi.mobile-remote-control-1.0.0.piplug"
+        },
+        {
+          "id": "local.agy-cli",
+          "name": "AGY CLI",
+          "description": "Run the locally installed Antigravity CLI from PI-Desktop. Submit development tasks in the background, view their status and output, and cancel running tasks.",
+          "author": "",
+          "categories": [
+            "agents-workflow",
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 28,
+          "latestVersion": "0.3.0",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "ui.view"
+          ],
+          "package": "packages/local.agy-cli-0.3.0.piplug"
+        },
+        {
+          "id": "cn.star.grok-enhance",
+          "name": "Grok Enhance",
+          "description": "给 Grok 加执行纪律，并在每轮第一请求直接激活 Grep / Glob（以及已装的 memory / skill_manage）。",
+          "author": "TheFalreStar",
+          "categories": [
+            "agents-workflow",
+            "ai-models"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 425,
+          "latestVersion": "0.2.0",
+          "permissions": [
+            "agent.extension"
+          ],
+          "package": "packages/cn.star.grok-enhance-0.2.0.piplug"
+        },
+        {
+          "id": "local.pi-bot",
+          "name": "PI Bot",
+          "description": "Bring persistent AI Bot teams to PI Desktop, with private chats, multi-agent group collaboration, memory, skills, voice input, and app connections. An independently maintained adaptation of DeepSeek-Bot.",
+          "author": "vsd269",
+          "categories": [
+            "agents-workflow",
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 1084,
+          "latestVersion": "0.3.110",
+          "permissions": [
+            "agent.complete",
+            "agent.tool.register",
+            "background.service",
+            "desktop.control",
+            "fs.read",
+            "mcp.server.local",
+            "models.list",
+            "net.fetch",
+            "renderer.extension",
+            "ui.microphone",
+            "ui.panel",
+            "ui.theme",
+            "ui.view",
+            "usage.read"
+          ],
+          "package": "packages/local.pi-bot-0.3.110.piplug"
+        },
+        {
+          "id": "io.github.tonkic.agent-governance",
+          "name": "Agent Governance",
+          "description": "Repository handoff, project boards, source-backed architecture and Git collaboration with isolated worktrees and commit-bound verification.",
+          "author": "",
+          "categories": [
+            "agents-workflow",
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 358,
+          "latestVersion": "0.8.3",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "desktop.control",
+            "shell.openExternal",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/io.github.tonkic.agent-governance-0.8.3.piplug"
+        },
+        {
+          "id": "pi.session-orchestrator",
+          "name": "Session Orchestrator",
+          "description": "Coordinate durable PI-Desktop sessions with bidirectional messages, host-owned completion notifications, reliable results, and configured model selection.",
+          "author": "PI-Desktop",
+          "categories": [
+            "agents-workflow",
+            "desktop-system"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 2141,
+          "latestVersion": "0.8.0",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "desktop.control",
+            "models.list"
+          ],
+          "package": "packages/pi.session-orchestrator-0.8.0.piplug"
+        },
+        {
+          "id": "pi.thinkrail",
+          "name": "ThinkRail",
+          "description": "ThinkRail for PI-Desktop: a spec-graph the agent can read, query and maintain (7 spec_* tools), 10 workflow skills (including the authoring checklist for the family), and a panel with a specs browser.",
+          "author": "",
+          "categories": [
+            "agents-workflow",
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 527,
+          "latestVersion": "1.7.1",
+          "permissions": [
+            "agent.extension",
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "fs.delete",
+            "fs.read",
+            "fs.write",
+            "ui.view"
+          ],
+          "package": "packages/pi.thinkrail-1.7.1.piplug"
+        },
+        {
+          "id": "corripo.superagent-orchestrator",
+          "name": "Superagent Orchestrator",
+          "description": "Route work from the main agent to isolated worker sessions. Delegation is asynchronous by default: the host appends a result card when a worker's turn ends, so the orchestrator dispatches and ends its turn instead of polling. Workers close their report with a status contract (state: ready | blocked | failed, human_action) so a blocked result shows \"needs your decision\" on the card and a ready one needs nothing.",
+          "author": "",
+          "categories": [
+            "agents-workflow",
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 103,
+          "latestVersion": "0.2.4",
+          "permissions": [
+            "agent.tool.register",
+            "composer.suggest",
+            "desktop.control",
+            "models.list",
+            "session.update.all",
+            "ui.view"
+          ],
+          "package": "packages/corripo.superagent-orchestrator-0.2.4.piplug"
+        },
+        {
+          "id": "eskwisit.test-warden",
+          "name": "Test Warden",
+          "description": "Keeps unit tests in step with code, for any test framework: uses the project's own verified test command, finds regressions on old vs new code, builds test suites for files without touching them, keeps only tests that can fail, and reports bugs instead of fixing them.",
+          "author": "Eskwisit",
+          "categories": [
+            "agents-workflow",
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 47,
+          "latestVersion": "0.8.0",
+          "permissions": [
+            "agent.extension",
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "fs.read",
+            "fs.write"
+          ],
+          "package": "packages/eskwisit.test-warden-0.8.0.piplug"
+        },
+        {
+          "id": "local.pi-matt-workflow",
+          "name": "PI Matt Workflow",
+          "description": "把 Matt Pocock 工程技能装进 PI-Desktop：规划、实现、测试、评审。不含记忆、画图或 MCP。",
+          "author": "YahooYuan666",
+          "categories": [
+            "agents-workflow"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 175,
+          "latestVersion": "1.1.1",
+          "permissions": [
+            "agent.prompt.inject"
+          ],
+          "package": "packages/local.pi-matt-workflow-1.1.1.piplug"
+        },
+        {
+          "id": "io.github.xinzhihong.group-rooms",
+          "name": "Group Rooms",
+          "description": "Create or join shared rooms, chat in native sessions, and manage members in the work panel.",
+          "author": "xinzhihong-ship-it",
+          "categories": [
+            "agents-workflow"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 252,
+          "latestVersion": "0.1.1",
+          "permissions": [
+            "background.service",
+            "desktop.control",
+            "fs.read",
+            "models.list",
+            "net.anyHost",
+            "renderer.extension",
+            "secrets.store",
+            "session.manage.own",
+            "session.read.own",
+            "ui.view"
+          ],
+          "package": "packages/io.github.xinzhihong.group-rooms-0.1.1.piplug"
+        }
+      ]
+    },
+    {
+      "id": "ai-models",
+      "label": {
+        "en": "Models & Providers",
+        "zh-CN": "模型与供应商"
+      },
+      "count": 11,
+      "plugins": [
+        {
+          "id": "local.image-budget",
+          "name": "Image Budget",
+          "description": "Budget-aware image previews and original-coordinate crops. Auto 2048px/512KiB; high detail 4096px/1MiB. Preserves source files; no network permissions. Does not rewrite pasted attachments or existing history.",
+          "author": "",
+          "categories": [
+            "ai-models",
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 59,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.tool.register",
+            "fs.read"
+          ],
+          "package": "packages/local.image-budget-0.1.0.piplug"
+        },
+        {
+          "id": "io.github.moyunliuyin.cline-upstream",
+          "name": "cline使用与上游选择",
+          "description": "Expose ClinePass' real upstream choice.\r\n\r\nEvery chat request is logged with the provider that actually served it, how many fallbacks remained, the prompt-cache hit count and the exact cost. The model list ships 18 built-in cline-pass models with their context window and thinking levels; tick the ones you allow and anything else is rejected at forward time with 404 model_not_enabled. The ClinePass API key is sealed at rest with Windows DPAPI (bound to the current user) — only ciphertext touches disk, and it is decrypted into memory once at startup.\r\n\r\nNote: the Cline gateway ignores client-side routing hints. provider.only and allow_fallbacks were tested with three different providers and the request still landed on the affinity-pinned upstream, so this plugin reports the real route instead of promising to pin it.",
+          "author": "",
+          "categories": [
+            "ai-models",
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 103,
+          "latestVersion": "0.7.8",
+          "permissions": [
+            "background.service",
+            "provider.register",
+            "ui.panel"
+          ],
+          "package": "packages/io.github.moyunliuyin.cline-upstream-0.7.8.piplug"
+        },
+        {
+          "id": "io.github.chengzhi-c.pi-desktop-wtq-pool",
+          "name": "WTQ Pool",
+          "description": "把本机 WorkBuddy、Trae、Qoder 的桌面登录接进 PI-Desktop。WorkBuddy 被限流时自动换号，三家各有开关。",
+          "author": "chengzhi-c (PI-Desktop port of XDTrees/dsh-workbuddy-xdpool)",
+          "categories": [
+            "ai-models",
+            "integrations"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 855,
+          "latestVersion": "1.4.2",
+          "permissions": [
+            "background.service",
+            "clipboard.write",
+            "models.list",
+            "provider.register",
+            "renderer.extension",
+            "shell.openExternal",
+            "ui.panel"
+          ],
+          "package": "packages/io.github.chengzhi-c.pi-desktop-wtq-pool-1.4.2.piplug"
+        },
+        {
+          "id": "community.cloudflare-workers-ai",
+          "name": "Cloudflare Workers AI",
+          "description": "Connect PI-Desktop to Cloudflare Workers AI through a local OpenAI-compatible Chat Completions bridge. Includes dynamic model discovery, streaming, and tool-call forwarding.",
+          "author": "",
+          "categories": [
+            "ai-models"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 51,
+          "latestVersion": "0.1.2",
+          "permissions": [
+            "background.service",
+            "clipboard.write",
+            "net.fetch",
+            "ui.panel"
+          ],
+          "package": "packages/community.cloudflare-workers-ai-0.1.2.piplug"
+        },
+        {
+          "id": "local.pi-desktop-workbuddy",
+          "name": "pi-desktop-workbuddy",
+          "description": "帮你在pi-desktop中使用workbuddy的免费积分，喜欢的可以给我的github点个星星吗",
+          "author": "",
+          "categories": [
+            "ai-models"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 770,
+          "latestVersion": "1.0.7",
+          "permissions": [
+            "background.service",
+            "provider.register",
+            "ui.panel"
+          ],
+          "package": "packages/local.pi-desktop-workbuddy-1.0.7.piplug"
+        },
+        {
+          "id": "io.github.cydione.prompt-injector",
+          "name": "Prompt Injector",
+          "description": "Bind system prompts to specific models. Sessions using a bound model get the prompt injected automatically, with per-item switches, first-turn or whole-session scope, and an injection log.",
+          "author": "",
+          "categories": [
+            "ai-models"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 195,
+          "latestVersion": "1.2.0",
+          "permissions": [
+            "agent.extension",
+            "models.list",
+            "ui.panel"
+          ],
+          "package": "packages/io.github.cydione.prompt-injector-1.2.0.piplug"
+        },
+        {
+          "id": "local.pi-commandcode-desktop",
+          "name": "pi-commandcode-desktop",
+          "description": "帮你在pi-desktop上面使用commandcodego的订阅，喜欢的可以给我的github点个星星吗",
+          "author": "",
+          "categories": [
+            "ai-models"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 279,
+          "latestVersion": "0.2.0",
+          "permissions": [
+            "background.service",
+            "provider.register",
+            "shell.openExternal",
+            "ui.panel"
+          ],
+          "package": "packages/local.pi-commandcode-desktop-0.2.0.piplug"
+        },
+        {
+          "id": "pi.clinepass",
+          "name": "Cline Pass For Pi Desktop",
+          "description": "非常便宜的Cline Pass接入Pi-Desktop",
+          "author": "",
+          "categories": [
+            "ai-models"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 312,
+          "latestVersion": "1.3.0",
+          "permissions": [
+            "provider.register"
+          ],
+          "package": "packages/pi.clinepass-1.3.0.piplug"
+        },
+        {
+          "id": "com.opencode2pi",
+          "name": "OpenCode Free Models",
+          "description": "A very simple tool to apply free models from OpenCode to pi-desktop; availability is not guaranteed.",
+          "author": "",
+          "categories": [
+            "ai-models"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 1066,
+          "latestVersion": "0.5.5",
+          "permissions": [
+            "background.service",
+            "provider.register"
+          ],
+          "package": "packages/com.opencode2pi-0.5.5.piplug"
+        },
+        {
+          "id": "community.workbuddy-connect",
+          "name": "WorkBuddy Connect",
+          "description": "Connect your own WorkBuddy or WorkBuddy AI account to PI through a local OpenAI Chat Completions bridge that starts with the PI plugin. Includes a configuration, key, authentication and model dashboard. Based on corrinehu/dsh-workbuddy-connect (MIT). Requires one-time PI model setup; not an official integration.",
+          "author": "JHua07",
+          "categories": [
+            "ai-models",
+            "integrations"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 500,
+          "latestVersion": "0.4.1",
+          "permissions": [
+            "background.service",
+            "clipboard.write",
+            "shell.openExternal",
+            "ui.panel"
+          ],
+          "package": "packages/community.workbuddy-connect-0.4.1.piplug"
+        },
+        {
+          "id": "adoin.deepseek-harness",
+          "name": "DeepSeek DSH向优化",
+          "description": "让DeepSeek的模型在pi-desktop上使用更接近dsh：提示词优化、请求协议、缓存和推理参数优化。",
+          "author": "",
+          "categories": [
+            "ai-models"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 600,
+          "latestVersion": "0.2.0",
+          "permissions": [
+            "agent.extension"
+          ],
+          "package": "packages/adoin.deepseek-harness-0.2.0.piplug"
+        }
+      ]
+    },
+    {
+      "id": "desktop-system",
+      "label": {
+        "en": "Desktop & System",
+        "zh-CN": "桌面与系统"
+      },
+      "count": 14,
+      "plugins": [
+        {
+          "id": "local.unipi",
+          "name": "UniPi",
+          "description": "Muse Desktop, adapted for PI-Desktop! UniPi is an unofficial port of the open-source Muse Desktop project, bringing its interface and themes to PI-Desktop with your configured models—no Muse Code CLI required. Includes conversation management, model switching, project file previews, read-only Git information, and replacement unicorn artwork.\r\n\r\nBased on Muse Desktop by Robert Courson (@robzilla1738), with original attribution and MIT license preserved. Model tool execution, attachments, and microphone input are currently unavailable.",
+          "author": "vsd269",
+          "categories": [
+            "desktop-system",
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 216,
+          "latestVersion": "0.3.24",
+          "permissions": [
+            "agent.complete",
+            "desktop.control",
+            "fs.read",
+            "models.list",
+            "renderer.extension",
+            "shell.openExternal",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/local.unipi-0.3.24.piplug"
+        },
+        {
+          "id": "com.vastsa.side-chat",
+          "name": "Side Chat",
+          "description": "A docked sidebar chat that talks with your signed-in models, can attach the current session as context, and can send a reply back into that session.",
+          "author": "VastSa",
+          "categories": [
+            "desktop-system"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 1058,
+          "latestVersion": "0.1.15",
+          "permissions": [
+            "agent.complete",
+            "agent.extension",
+            "clipboard.write",
+            "desktop.control",
+            "models.list",
+            "renderer.extension",
+            "shell.openExternal",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/com.vastsa.side-chat-0.1.15.piplug"
+        },
+        {
+          "id": "pi.workspace-file-guard",
+          "name": "C盘防垃圾",
+          "description": "防止模型把测试、日志、缓存、临时文件写到系统盘、桌面、下载。垃圾只待在当前项目的 Temp 或 scratch。",
+          "author": "xingleiwu",
+          "categories": [
+            "desktop-system"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 382,
+          "latestVersion": "0.2.7",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register"
+          ],
+          "package": "packages/pi.workspace-file-guard-0.2.7.piplug"
+        },
+        {
+          "id": "hawchou.mumu-player",
+          "name": "MuMu Player Toolkit",
+          "description": "Locate a MuMu Android emulator installation, drive the whole MuMuManager command surface, and keep the winhttp proxy VIP patch table in sync with the installed build. Detection is automatic with a manual root override as the fallback. The patch engine backs up before every write, skips any point whose original bytes do not match, and can restore the previous file.",
+          "author": "hawchou1995",
+          "categories": [
+            "desktop-system",
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 206,
+          "latestVersion": "0.3.1",
+          "permissions": [
+            "agent.tool.register",
+            "ui.panel"
+          ],
+          "package": "packages/hawchou.mumu-player-0.3.1.piplug"
+        },
+        {
+          "id": "local.mac-file-open",
+          "name": "Mac 文件打开增强（macOS Apple Silicon）",
+          "description": "macOS 专用本地文件链接右键菜单增强：支持在 Finder 中显示、使用默认应用打开、选择系统关联应用（打开方式）、应用内预览及复制完整或相对路径。仅支持 macOS，目前内置原生助手仅编译了 Apple Silicon (arm64) 版本。",
+          "author": "RugkeyPro",
+          "categories": [
+            "desktop-system",
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 142,
+          "latestVersion": "1.0.0",
+          "permissions": [
+            "clipboard.write",
+            "renderer.extension"
+          ],
+          "package": "packages/local.mac-file-open-1.0.0.piplug"
+        },
+        {
+          "id": "io.github.xideadev.skill-hub",
+          "name": "技能管理",
+          "description": "PI-Desktop 官方级侧边栏技能管理工作台：直观查看、分类检索、启用控制及项目/全局精准注入。",
+          "author": "xidea",
+          "categories": [
+            "desktop-system",
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 489,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.complete",
+            "agent.extension",
+            "agent.prompt.inject",
+            "desktop.control",
+            "models.list",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/io.github.xideadev.skill-hub-0.1.0.piplug"
+        },
+        {
+          "id": "cn.star.computer-use",
+          "name": "Computer Use（电脑操作）",
+          "description": "复刻 Codex 的操控功能，让 AI 直接操控电脑完成简单作业。",
+          "author": "TheFalreStar",
+          "categories": [
+            "desktop-system"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 3587,
+          "latestVersion": "0.5.0",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "ui.panel"
+          ],
+          "package": "packages/cn.star.computer-use-0.5.0.piplug"
+        },
+        {
+          "id": "mfy.pi-desktop-open-tools",
+          "name": "pi-desktop-open-tools",
+          "description": "An entry point for launching external tools has been added below the project chat box; you can configure it to open tools such as VS Code, a terminal, etc.",
+          "author": "",
+          "categories": [
+            "desktop-system",
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 137,
+          "latestVersion": "0.5.0",
+          "permissions": [
+            "notify",
+            "renderer.extension"
+          ],
+          "package": "packages/mfy.pi-desktop-open-tools-0.5.0.piplug"
+        },
+        {
+          "id": "adoin.panel.anywhere",
+          "name": "Anywhere Panel",
+          "description": "Connect Pi Desktop to Agents Anywhere and access workspace conversations from mobile or web. Discover existing sessions, create chats, send messages, sync text replies and task status, and interrupt running tasks. Includes password-encrypted connection storage and tabs for status, connection management and events. Workspace sharing requires explicit local consent.",
+          "author": "",
+          "categories": [
+            "desktop-system",
+            "integrations"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 645,
+          "latestVersion": "2.2.2",
+          "permissions": [
+            "background.service",
+            "desktop.control",
+            "models.list",
+            "net.anyHost",
+            "net.fetch",
+            "net.websocket",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/adoin.panel.anywhere-2.2.2.piplug"
+        },
+        {
+          "id": "io.github.eureka-0x01.open-with",
+          "name": "OpenWith",
+          "description": "通过资源管理器、代码编辑器或其他应用打开当前 PI-Desktop 项目目录。可管理自定义打开方式、记住所选应用，并在输入框旁显示应用图标。需要 PI-Desktop 0.9.0 或更高版本。",
+          "author": "Eureka-0x01",
+          "categories": [
+            "desktop-system"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 207,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "renderer.extension"
+          ],
+          "package": "packages/io.github.eureka-0x01.open-with-0.1.0.piplug"
+        },
+        {
+          "id": "local.pi-session-filter",
+          "name": "会话来源过滤(适用于只想显示PI-Desktop自己的会话)",
+          "description": "在侧边栏按来源和时间筛选会话：勾选你想看到的（PI-Desktop 原生会话 / Pi 会话 / 最新 / 近 7 天 / 近 14 天 / 更早），不勾就是全部显示。项目标题栏上有一个漏斗按钮。",
+          "author": "麦铭",
+          "categories": [
+            "desktop-system"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 150,
+          "latestVersion": "0.4.0",
+          "permissions": [
+            "background.service",
+            "renderer.extension"
+          ],
+          "package": "packages/local.pi-session-filter-0.4.0.piplug"
+        },
+        {
+          "id": "local.pi-canvas",
+          "name": "PI Canvas",
+          "description": "Right-side local Canvas for PI-Desktop with isolated React views, versioned source and persistent state.",
+          "author": "payAgain",
+          "categories": [
+            "desktop-system",
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 326,
+          "latestVersion": "0.1.5",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "clipboard.write",
+            "fs.read",
+            "ui.view"
+          ],
+          "package": "packages/local.pi-canvas-0.1.5.piplug"
+        },
+        {
+          "id": "local.sidebar-labels",
+          "name": "Sidebar Labels",
+          "description": "Choose symbols and colors for conversations, and color existing project folder icons. Labels stay on your device.",
+          "author": "",
+          "categories": [
+            "desktop-system"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 72,
+          "latestVersion": "0.1.1",
+          "permissions": [
+            "renderer.extension"
+          ],
+          "package": "packages/local.sidebar-labels-0.1.1.piplug"
+        },
+        {
+          "id": "io.github.xideadev.task-dida",
+          "name": "任务提示音",
+          "description": "在 AI 智能体完成任务回合、发生报错或等待操作时播放清脆悦耳的系统提示音，支持试听与自定义替换。",
+          "author": "XideaDev",
+          "categories": [
+            "desktop-system"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 365,
+          "latestVersion": "1.0.4",
+          "permissions": [
+            "desktop.control",
+            "ui.panel"
+          ],
+          "package": "packages/io.github.xideadev.task-dida-1.0.4.piplug"
+        }
+      ]
+    },
+    {
+      "id": "developer-tools",
+      "label": {
+        "en": "Developer Tools",
+        "zh-CN": "开发工具"
+      },
+      "count": 25,
+      "plugins": [
+        {
+          "id": "pi.piopt",
+          "name": "PiOpt",
+          "description": "PiOpt 是 PI-Desktop 的控制台插件：外观（界面动效的克制预设与实时预览、减弱动态保护、推理强度滑杆的吸附动效，以及可即时开关的窗口磨砂材质、背景图与 Wallpaper Engine 壁纸（video 直接播放、scene 由随插件分发的 WebWallGL 引擎渲染），以及按帧率重绘视频壁纸的性能模式）、行为（聊天框的模型浮窗始终列出全部模型，可按默认顺序 / 供应商 / 厂商 / 名称排列，选中标记可用圆角框替代对勾，推理强度滑杆的档位可译成中文，窗口入口（新建任务、搜索）可从会话标题栏搬进侧边栏）、远程（同一局域网里配对后的设备可以看会话、发指令、停止运行，电脑浏览器同样可用）与插件市场（读取官方目录，经镜像下载并按 sha256 校验），并在侧边栏左下角第二个按钮后提供一个控制台入口。",
+          "author": "Lu-Mine",
+          "categories": [
+            "developer-tools",
+            "productivity",
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 64,
+          "latestVersion": "2.0.0",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "clipboard.write",
+            "desktop.control",
+            "net.fetch",
+            "renderer.extension",
+            "session.read",
+            "shell.openExternal",
+            "ui.panel",
+            "ui.theme"
+          ],
+          "package": "packages/pi.piopt-2.0.0.piplug"
+        },
+        {
+          "id": "pi.super-domain-man",
+          "name": "Super Domain Man",
+          "description": "A local-first DNS and SSL workspace for Alibaba Cloud, Tencent Cloud, Cloudflare, AWS Route53, Volcano Engine and Huawei Cloud. Credentials stay on this device.",
+          "author": "",
+          "categories": [
+            "developer-tools",
+            "integrations"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 213,
+          "latestVersion": "0.4.4",
+          "permissions": [
+            "agent.tool.register",
+            "clipboard.read",
+            "clipboard.write",
+            "net.fetch",
+            "notify",
+            "shell.openExternal",
+            "ui.panel"
+          ],
+          "package": "packages/pi.super-domain-man-0.4.4.piplug"
+        },
+        {
+          "id": "local.pi-trajectory",
+          "name": "pi-desktop-trajectory",
+          "description": "DSH-like session trajectory, Turn AI conversations into clear, searchable timelines. Track tool calls, parallel activity, and token usage; inspect messages, results, errors, and prompts—all in one place. Read-only and local, Trajectory makes every session easier to understand and review.\n\n类DSH会话轨迹，把 AI 会话从“聊完就翻不到”变成一份清晰可查的工作记录：将当前会话整理成按时间排列的消息账本，直观呈现模型轮次、工具调用顺序与并发耗时，并可搜索、筛选、分页，快速定位关键对话和慢任务；点开任意记录，还能检查工具参数与结果、Token 用量、错误信息及 Prompt 快照。无论是复盘一次复杂任务、排查工具为什么耗时，还是了解 Token 花在哪里，都能少翻记录、少猜原因。数据仅在本地只读查看，不写入会话、不控制 Agent——让每次 AI 协作都更透明、更容易复盘。",
+          "author": "DestinyCycloid",
+          "categories": [
+            "developer-tools",
+            "productivity",
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 26,
+          "latestVersion": "0.2.0",
+          "permissions": [
+            "fs.read",
+            "session.read.all",
+            "ui.view",
+            "usage.read"
+          ],
+          "package": "packages/local.pi-trajectory-0.2.0.piplug"
+        },
+        {
+          "id": "pi.terminal",
+          "name": "Terminal",
+          "description": "Otty-inspired interactive terminal for PI-Desktop. Docks in the right work panel (no separate window), with tabs, cross-platform shell profiles, and copy/paste.",
+          "author": "PI-Desktop",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 156,
+          "latestVersion": "0.1.6",
+          "permissions": [
+            "agent.prompt.inject",
+            "background.service",
+            "clipboard.read",
+            "clipboard.write",
+            "ui.view"
+          ],
+          "package": "packages/pi.terminal-0.1.6.piplug"
+        },
+        {
+          "id": "local.remote-tools",
+          "name": "Remote SSH Tools",
+          "description": "SSH 远程读取、写入、编辑与命令执行；适配 @oresk/pi-remote-tools。需要已配置的密钥和可信主机。",
+          "author": "jiege6-66",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 789,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.extension"
+          ],
+          "package": "packages/local.remote-tools-0.1.0.piplug"
+        },
+        {
+          "id": "cc.fee.pi-terminal",
+          "name": "PI-Terminal",
+          "description": "A real terminal the agent can drive: multi-session local shells and SSH, command read/write, upload/download, host and settings management, bastion/jump hosts, host-key checks, all well supported across platforms.",
+          "author": "Sunrise",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 321,
+          "latestVersion": "1.0.0",
+          "permissions": [
+            "agent.tool.register",
+            "clipboard.read",
+            "clipboard.write",
+            "net.fetch",
+            "notify",
+            "ui.view"
+          ],
+          "package": "packages/cc.fee.pi-terminal-1.0.0.piplug"
+        },
+        {
+          "id": "local.terminal",
+          "name": "侧边终端工具",
+          "description": "PI-Desktop 工作面板里的内嵌终端：按项目隔离会话，支持 ⌘T 唤起、右键菜单和输入法自动切换。",
+          "author": "zwwangoo",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 559,
+          "latestVersion": "0.5.0",
+          "permissions": [
+            "clipboard.read",
+            "clipboard.write",
+            "shell.openExternal",
+            "ui.view"
+          ],
+          "package": "packages/local.terminal-0.5.0.piplug"
+        },
+        {
+          "id": "io.github.muzimu217.deps-audit",
+          "name": "Deps Audit",
+          "description": "依赖漏洞扫描：唤起 osv-scanner 扫描工作区，列出 OSV 数据库中的依赖漏洞，让 Agent 给出升级或修复 patch。",
+          "author": "muzimu217",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 303,
+          "latestVersion": "0.2.0",
+          "permissions": [
+            "agent.tool.register",
+            "clipboard.write",
+            "fs.read",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/io.github.muzimu217.deps-audit-0.2.0.piplug"
+        },
+        {
+          "id": "io.github.liushunqiu.pi-idea-git",
+          "name": "IDEA-GIT",
+          "description": "方便推送代码到git仓库",
+          "author": "",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 563,
+          "latestVersion": "0.3.0",
+          "permissions": [
+            "agent.complete",
+            "clipboard.write",
+            "fs.read",
+            "models.list",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/io.github.liushunqiu.pi-idea-git-0.3.0.piplug"
+        },
+        {
+          "id": "bone.openpencil",
+          "name": "Bone OpenPencil",
+          "description": "A PI-Desktop port of the DSH OpenPencil plugin for inspecting and editing OpenPencil .op design documents. It supports OpenPencil v0.8.6 pages and legacy documents.",
+          "author": "Bone",
+          "categories": [
+            "developer-tools",
+            "media-creative"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 15,
+          "latestVersion": "0.2.0",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "fs.read",
+            "fs.write",
+            "ui.view"
+          ],
+          "package": "packages/bone.openpencil-0.2.0.piplug"
+        },
+        {
+          "id": "pi.ssh-manager",
+          "name": "SSH Manager",
+          "description": "A local-first SSH host manager for PI-Desktop with local OpenSSH config import, identity-file selection, and bounded high-risk commands.",
+          "author": "PI-Desktop",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 176,
+          "latestVersion": "0.1.6",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "ui.panel"
+          ],
+          "package": "packages/pi.ssh-manager-0.1.6.piplug"
+        },
+        {
+          "id": "eskwisit.ast-lens",
+          "name": "AST Lens",
+          "description": "The agent reads code as code: structural search and rewrite with ast-grep, and go-to-definition, references, rename, hover, symbols and diagnostics from the language server picked by the file extension, and a debugger that shows the stack and values at a breakpoint, instead of grepping text.",
+          "author": "Eskwisit",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 87,
+          "latestVersion": "0.9.0",
+          "permissions": [
+            "agent.extension",
+            "agent.prompt.inject"
+          ],
+          "package": "packages/eskwisit.ast-lens-0.9.0.piplug"
+        },
+        {
+          "id": "local.pi-desktop-install-guard",
+          "name": "一次装到位",
+          "description": "给 PI-Desktop 写插件并装到位：先分清 Desktop 和 PI CLI，再按官方模板写 manifest/技能/面板，然后 Scaffold → Check → Pack → 插件页装 .piplug。不是给 Windows 桌面装软件。",
+          "author": "YahooYuan666",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 130,
+          "latestVersion": "1.2.0",
+          "permissions": [
+            "agent.prompt.inject"
+          ],
+          "package": "packages/local.pi-desktop-install-guard-1.2.0.piplug"
+        },
+        {
+          "id": "io.github.muzimu217.session-import",
+          "name": "Universal Session Import",
+          "description": "一体化会话导入与熔炉：扫描本机的 ZCode、WorkBuddy、Claude Code、Codex、OpenCode、Pi 并导入会话；可用声明式 JSON 自定义来源扩展；再读回这些会话，用宿主额度蒸馏成项目约定与可复用做法。",
+          "author": "muzimu217",
+          "categories": [
+            "developer-tools",
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 865,
+          "latestVersion": "0.4.9",
+          "permissions": [
+            "agent.complete",
+            "fs.read",
+            "fs.write",
+            "models.list",
+            "project.create",
+            "session.import",
+            "session.read",
+            "session.read.own",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/io.github.muzimu217.session-import-0.4.9.piplug"
+        },
+        {
+          "id": "local.source-code-mgmt",
+          "name": "Source Code Mgmt",
+          "description": "",
+          "author": "",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 124,
+          "latestVersion": "0.9.1",
+          "permissions": [
+            "agent.tool.register",
+            "fs.read",
+            "ui.view"
+          ],
+          "package": "packages/local.source-code-mgmt-0.9.1.piplug"
+        },
+        {
+          "id": "local.git-workbench",
+          "name": "Git Workbench",
+          "description": "模型读你本次改动，自动写出规范的提交信息：在 PI-Desktop 右侧工作面板查看改动文件、按文件暂存或放弃，点一下就让模型根据 diff 生成 commit message（也可以自己手写），再提交、拉取、推送；面板底部还能查看提交历史与单个提交的属性、改动文件和差异，全程不用离开应用。",
+          "author": "white",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 60,
+          "latestVersion": "0.3.0",
+          "permissions": [
+            "agent.complete",
+            "models.list",
+            "ui.view"
+          ],
+          "package": "packages/local.git-workbench-0.3.0.piplug"
+        },
+        {
+          "id": "pi.file-manager",
+          "name": "File Manager",
+          "description": "Browse, view and edit the open project in the right work panel: a full directory tree with per-file-type icons, syntax-highlighted editing, a Markdown preview, image and media viewing, CSV/JSON structured views, read-only SQLite browsing with a SQL query box, a context menu for creating and renaming, and filename search.",
+          "author": "",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 10228,
+          "latestVersion": "0.9.1",
+          "permissions": [
+            "fs.read",
+            "ui.view"
+          ],
+          "package": "packages/pi.file-manager-0.9.1.piplug"
+        },
+        {
+          "id": "io.github.realzsy.opencode-quota-bubble",
+          "name": "OpenCode Go 额度气泡",
+          "description": "在聊天输入框旁实时显示 OpenCode Go 订阅剩余额度（滚动 5 小时档，剩余 ≤25% 变黄、≤10% 变红，悬停看三档明细，点击打开详情面板）。只读，仅访问一个接口；中英双语，默认跟随系统语言。",
+          "author": "realzsy (based on caopengfei's pi-desktop-opencode-quota)",
+          "categories": [
+            "developer-tools",
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 37,
+          "latestVersion": "0.5.0",
+          "permissions": [
+            "models.list",
+            "net.fetch",
+            "notify",
+            "renderer.extension",
+            "ui.panel"
+          ],
+          "package": "packages/io.github.realzsy.opencode-quota-bubble-0.5.0.piplug"
+        },
+        {
+          "id": "io.github.hawchou1995.pi-desktop-blender-bridge",
+          "name": "PI Blender Bridge",
+          "description": "Drive Blender from PI-Desktop over a loopback Gateway: six agent tools (blender_session / blender_op / blender_py / blender_see / blender_run / blender_inspect), protocol 12 addon handshake, GUI capture, bounded headless jobs, lease/scope/txn. Host adaptation of dsh-blender-plugin 3.1.0-alpha.1 (pinned commit 6c56147); the 34-family/228-op catalog and the Python kernel are the upstream runtime, not a reimplementation.",
+          "author": "hawchou1995",
+          "categories": [
+            "developer-tools",
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 24,
+          "latestVersion": "3.1.5",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "ui.panel"
+          ],
+          "package": "packages/io.github.hawchou1995.pi-desktop-blender-bridge-3.1.5.piplug"
+        },
+        {
+          "id": "pi.gitlens",
+          "name": "Git Lens",
+          "description": "GitLens-inspired local Git management for PI-Desktop: status, history, diff, blame, branches, commits and stashes. Docks in the right work panel (no separate window). Human UI only — no agent tools.",
+          "author": "PI-Desktop",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 1535,
+          "latestVersion": "0.2.7",
+          "permissions": [
+            "ui.view"
+          ],
+          "package": "packages/pi.gitlens-0.2.7.piplug"
+        },
+        {
+          "id": "io.github.w1ndys.pi-open-in-vscode",
+          "name": "用 VSCode 打开",
+          "description": "用命令立刻用 Visual Studio Code 打开当前工作目录。",
+          "author": "w1ndys",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 250,
+          "latestVersion": "0.3.0",
+          "permissions": [
+            "notify"
+          ],
+          "package": "packages/io.github.w1ndys.pi-open-in-vscode-0.3.0.piplug"
+        },
+        {
+          "id": "io.github.hufangyuan460-blip.windows-terminal",
+          "name": "Windows ConPTY Terminal 终端",
+          "description": "在工作面板中使用真正的 Windows 交互式终端：ConPTY 伪终端，支持 PowerShell 7 / Windows PowerShell 5.1 / cmd、多标签、中文输入输出、复制粘贴与 Ctrl+C 中断，终端内容不会交给 AI。",
+          "author": "",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 294,
+          "latestVersion": "1.1.5",
+          "permissions": [
+            "clipboard.read",
+            "clipboard.write",
+            "ui.view"
+          ],
+          "package": "packages/io.github.hufangyuan460-blip.windows-terminal-1.1.5.piplug"
+        },
+        {
+          "id": "local.run-deck",
+          "name": "Run Deck",
+          "description": "Run Deck keeps a project's launch commands one click away in a work-panel tab: start and stop them, watch their output, and let the agent manage the list.",
+          "author": "PI-Desktop",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 15,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.tool.register",
+            "ui.view"
+          ],
+          "package": "packages/local.run-deck-0.1.0.piplug"
+        },
+        {
+          "id": "pi.log-viewer",
+          "name": "Log Viewer",
+          "description": "大日志文件查看器：GB 级流式分页、虚拟滚动、实时跟随、搜索高亮、文本/等级过滤、钉住对比。Log viewer for huge files: paging, tail, search, filter, pin.",
+          "author": "Tioit-Wang",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 353,
+          "latestVersion": "0.2.1",
+          "permissions": [
+            "clipboard.write",
+            "fs.read",
+            "ui.panel"
+          ],
+          "package": "packages/pi.log-viewer-0.2.1.piplug"
+        },
+        {
+          "id": "io.github.w1ndys.pi-open-git-web",
+          "name": "在浏览器打开仓库",
+          "description": "读取当前仓库的 origin，在默认浏览器打开对应网页。",
+          "author": "w1ndys",
+          "categories": [
+            "developer-tools"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 151,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "notify",
+            "shell.openExternal"
+          ],
+          "package": "packages/io.github.w1ndys.pi-open-git-web-0.1.0.piplug"
+        }
+      ]
+    },
+    {
+      "id": "fun",
+      "label": {
+        "en": "Fun",
+        "zh-CN": "娱乐休闲"
+      },
+      "count": 1,
+      "plugins": [
+        {
+          "id": "icedly.moyu-games",
+          "name": "摸鱼小游戏",
+          "description": "右侧工作面板里的休闲小游戏合集：扫雷、2048、纸牌接龙、俄罗斯方块、贪吃蛇。纯本地运行，不访问网络与文件系统；每个游戏各自记住最高分、设置与累计时长，跨会话保留。",
+          "author": "cjly90",
+          "categories": [
+            "fun"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 263,
+          "latestVersion": "0.5.0",
+          "permissions": [
+            "ui.view"
+          ],
+          "package": "packages/icedly.moyu-games-0.5.0.piplug"
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "label": {
+        "en": "Integrations",
+        "zh-CN": "第三方接入"
+      },
+      "count": 5,
+      "plugins": [
+        {
+          "id": "io.github.xideadev.pi-wechatbot",
+          "name": "微信 BOT",
+          "description": "PI_WeChatBot：在微信中与 PI-Desktop 无缝协同，双向同步、文件互传、远程智能会话控制。",
+          "author": "Xidea",
+          "categories": [
+            "integrations"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 563,
+          "latestVersion": "1.4.0",
+          "permissions": [
+            "agent.extension",
+            "agent.tool.register",
+            "desktop.control",
+            "ui.panel"
+          ],
+          "package": "packages/io.github.xideadev.pi-wechatbot-1.4.0.piplug"
+        },
+        {
+          "id": "local.chrome-cdp",
+          "name": "Chrome CDP",
+          "description": "Real Google Chrome for the agent: launches a visible Chrome window and drives it over the DevTools Protocol (navigate, accessibility snapshot, click, fill, screenshots, JavaScript, console, tabs, raw CDP).",
+          "author": "",
+          "categories": [
+            "integrations"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 52,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.tool.register"
+          ],
+          "package": "packages/local.chrome-cdp-0.1.0.piplug"
+        },
+        {
+          "id": "local.mi-note",
+          "name": "mi-note小米笔记",
+          "description": "把小米云笔记做成 PI-Desktop 里的图形化工作面板，并让 AI 直接读写你的笔记。\n功能\n扫一扫登录 \n两栏界面 \n笔记管理 \n大纲 \n导出 \nMarkdown 预览 \n写作辅助 \n自动保存 \n\n删除可撤销 \nAI 问答\n自动同步 \n侧边栏\nAI 可以直接操作你的笔记\n插件内置 10 个工具，AI 能读取、搜索、创建、修改、删除笔记，无需任何额外配置。",
+          "author": "QL",
+          "categories": [
+            "integrations",
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 166,
+          "latestVersion": "0.2.7",
+          "permissions": [
+            "agent.complete",
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "background.service",
+            "clipboard.write",
+            "models.list",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/local.mi-note-0.2.7.piplug"
+        },
+        {
+          "id": "io.github.wenziji-hub.market-translator",
+          "name": "Marketplace Chinese Translation",
+          "description": "Chinese display for the skill and MCP marketplace: list cards and the pre-install detail sheet (title, description, full SKILL.md preview). Uses an optional Google Cloud Translation key (no model quota) or an already configured model; falls back to the model when Google fails. Originals, install commands and MCP settings stay untouched. Never reads your model base URL, API keys, chat history or project files.",
+          "author": "",
+          "categories": [
+            "integrations"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 418,
+          "latestVersion": "0.1.6",
+          "permissions": [
+            "agent.complete",
+            "models.list",
+            "net.fetch",
+            "renderer.extension"
+          ],
+          "package": "packages/io.github.wenziji-hub.market-translator-0.1.6.piplug"
+        },
+        {
+          "id": "cc.mcii.session-notify",
+          "name": "会话通知",
+          "description": "监听全部会话的状态变化，把标题和状态推到飞书、钉钉、企业微信、KOOK、Server酱、Telegram 或通用 Webhook。自定义 API 可选。不读消息正文。",
+          "author": "LectWolf",
+          "categories": [
+            "integrations"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 424,
+          "latestVersion": "1.0.1",
+          "permissions": [
+            "background.service",
+            "ui.panel"
+          ],
+          "package": "packages/cc.mcii.session-notify-1.0.1.piplug"
+        }
+      ]
+    },
+    {
+      "id": "media-creative",
+      "label": {
+        "en": "Media & Creative",
+        "zh-CN": "媒体与创意"
+      },
+      "count": 4,
+      "plugins": [
+        {
+          "id": "io.github.catdford.color-picker",
+          "name": "Color Picker",
+          "description": "Browse Tailwind and Material palettes, pick colors out of any image with a pixel loupe, build schemes with harmony rules or AI, check WCAG contrast and color blindness, and export CSS variables, Tailwind or JSON — or install the palette as a PI-Desktop theme.",
+          "author": "Gargantua",
+          "categories": [
+            "media-creative"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 297,
+          "latestVersion": "0.4.1",
+          "permissions": [
+            "agent.complete",
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "clipboard.read",
+            "clipboard.write",
+            "fs.read",
+            "models.list",
+            "ui.panel",
+            "ui.theme",
+            "ui.view"
+          ],
+          "package": "packages/io.github.catdford.color-picker-0.4.1.piplug"
+        },
+        {
+          "id": "cn.star.jianying-assistant",
+          "name": "Jianying Assistant",
+          "description": "用自然语言描述需求，即可完成视频截取、拼接、变速、配乐和字幕添加，生成可在剪映中继续编辑的草稿。",
+          "author": "TheFalreStar",
+          "categories": [
+            "media-creative"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 309,
+          "latestVersion": "0.1.1",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "ui.panel"
+          ],
+          "package": "packages/cn.star.jianying-assistant-0.1.1.piplug"
+        },
+        {
+          "id": "io.github.gzxingr.genui",
+          "name": "GenUI",
+          "description": "PI-Desktop port of omdsh-dev/dsh-genui: the model describes an interface as a dsh-ui JSON spec and the plugin renders it as real interactive components — stat/table/chart/plot, cards, steps, timelines, forms, quizzes with local grading, and an action loop back to the model.",
+          "author": "{\"name\":\"归星 (GzxingR)\",\"url\":\"https://github.com/GzxingR\"}",
+          "categories": [
+            "media-creative"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 872,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.extension",
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "ui.panel"
+          ],
+          "package": "packages/io.github.gzxingr.genui-0.1.0.piplug"
+        },
+        {
+          "id": "bone.aimedia.services",
+          "name": "AI媒体生成服务",
+          "description": "Generate PNG images from configured GPT image models in Agent conversations. Manage encrypted provider credentials and browse local generation records with previews and downloads. Credential persistence currently supports macOS.",
+          "author": "taokoplay",
+          "categories": [
+            "media-creative"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 190,
+          "latestVersion": "0.8.0",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "fs.read",
+            "fs.write",
+            "net.anyHost",
+            "net.fetch",
+            "ui.view"
+          ],
+          "package": "packages/bone.aimedia.services-0.8.0.piplug"
+        }
+      ]
+    },
+    {
+      "id": "memory-knowledge",
+      "label": {
+        "en": "Memory & Knowledge",
+        "zh-CN": "记忆与知识库"
+      },
+      "count": 10,
+      "plugins": [
+        {
+          "id": "cn.star.user-profile",
+          "name": "User Profile（用户画像）",
+          "description": "本地记「用户是谁」和「这台机器怎么用」。有字符上限。每轮注入系统提示，Agent 用 `memory` 工具写。\n不接远程记忆服务，不写 skill。兼容 modelcontextprotocol/server-memory。",
+          "author": "TheFalreStar",
+          "categories": [
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 625,
+          "latestVersion": "0.1.7",
+          "permissions": [
+            "agent.extension",
+            "notify"
+          ],
+          "package": "packages/cn.star.user-profile-0.1.7.piplug"
+        },
+        {
+          "id": "bone.project-wiki",
+          "name": "项目知识库",
+          "description": "A general user-owned project knowledge base with automatic agent memory, Obsidian-style tree explorer and multi-format asset management.",
+          "author": "taokoplay",
+          "categories": [
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 180,
+          "latestVersion": "0.4.1",
+          "permissions": [
+            "agent.extension",
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "fs.delete",
+            "fs.read",
+            "fs.write",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/bone.project-wiki-0.4.1.piplug"
+        },
+        {
+          "id": "eskwisit.mumble",
+          "name": "Mumble",
+          "description": "Mumble for PI-Desktop cuts the talk, not the facts. Code and errors stay exact. Each original is one call away.",
+          "author": "Eskwisit",
+          "categories": [
+            "memory-knowledge",
+            "writing"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 51,
+          "latestVersion": "0.6.3",
+          "permissions": [
+            "agent.extension"
+          ],
+          "package": "packages/eskwisit.mumble-0.6.3.piplug"
+        },
+        {
+          "id": "pi.prompt-switcher",
+          "name": "Prompt Switcher",
+          "description": "Manage local directory `.md` prompts: input or quickly select and apply them in the initial turn of a conversation (similar to `agents.md`), automatically ignoring existing chat history.",
+          "author": "yapool",
+          "categories": [
+            "memory-knowledge",
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 346,
+          "latestVersion": "1.0.1",
+          "permissions": [
+            "fs.read",
+            "ui.panel"
+          ],
+          "package": "packages/pi.prompt-switcher-1.0.1.piplug"
+        },
+        {
+          "id": "local.project-memory-api-probe",
+          "name": "KnowStack",
+          "description": "Concise, deduplicated native project memory for PI-Desktop, with session-bound saves, per-project automatic saving or user approval, and a memory editor.",
+          "author": "KnowStack",
+          "categories": [
+            "memory-knowledge",
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 325,
+          "latestVersion": "0.6.3",
+          "permissions": [
+            "agent.extension",
+            "agent.tool.register",
+            "renderer.extension",
+            "ui.view"
+          ],
+          "package": "packages/local.project-memory-api-probe-0.6.3.piplug"
+        },
+        {
+          "id": "local.hindsight.memory",
+          "name": "Hindsight Memory",
+          "description": "Hindsight Memory — PI-Desktop 插件\r\n一个插件，两部分：\r\n\r\n长期记忆（agent 侧）：包装官方 @vectorize-io/hindsight-coding-agents 的 pi 扩展，会话开始自动召回、 结束自动写回，并修掉 PI-Desktop 与上游之间的两处不兼容。\r\n配置面板（人侧）：工作面板「Hindsight 记忆」标签页，编辑 ~/.hindsight/coding-agent.json、 浏览/搜索/阅读 knowledge page、看同步诊断、向库提问。",
+          "author": "",
+          "categories": [
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 267,
+          "latestVersion": "0.2.3",
+          "permissions": [
+            "agent.extension",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/local.hindsight.memory-0.2.3.piplug"
+        },
+        {
+          "id": "axc00.project-knowledge",
+          "name": "Project Knowledge",
+          "description": "A per-project knowledge base for PI-Desktop. Relevant knowhow and specs are attached to each message automatically, the Agent can search and load entries, and new lessons are saved only after you confirm them on an in-chat card. Optional Jev dedup, off by default.",
+          "author": "",
+          "categories": [
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 661,
+          "latestVersion": "0.3.3",
+          "permissions": [
+            "agent.extension",
+            "agent.tool.register",
+            "fs.read",
+            "fs.write",
+            "net.fetch",
+            "ui.panel"
+          ],
+          "package": "packages/axc00.project-knowledge-0.3.3.piplug"
+        },
+        {
+          "id": "local.context-guard",
+          "name": "Context Guard",
+          "description": "Early native compaction and recoverable batched folding of old tool outputs. Preserves user messages, assistant conclusions and complete local history.",
+          "author": "",
+          "categories": [
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 172,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.extension"
+          ],
+          "package": "packages/local.context-guard-0.1.0.piplug"
+        },
+        {
+          "id": "cn.star.skill-learning",
+          "name": "Skill Learning（自学技能）",
+          "description": "你把一件事做完，它把以后还能照着做的步骤做成 SKILL，下次同类活可以直接用。\n会话比较长时会在后台自己复盘，聊天里不会冒出来。",
+          "author": "TheFalreStar",
+          "categories": [
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 2086,
+          "latestVersion": "0.2.0",
+          "permissions": [
+            "agent.complete",
+            "agent.extension",
+            "agent.prompt.inject",
+            "background.service",
+            "models.list",
+            "notify",
+            "ui.view"
+          ],
+          "package": "packages/cn.star.skill-learning-0.2.0.piplug"
+        },
+        {
+          "id": "in.memcode.memory",
+          "name": "Memcode Memory",
+          "description": "Give PI-Desktop agents explicit tools to save, search, and retrieve the signed-in user's Memcode memories.",
+          "author": "",
+          "categories": [
+            "memory-knowledge"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 1045,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.tool.register",
+            "net.fetch"
+          ],
+          "package": "packages/in.memcode.memory-0.1.0.piplug"
+        }
+      ]
+    },
+    {
+      "id": "productivity",
+      "label": {
+        "en": "Productivity",
+        "zh-CN": "效率工具"
+      },
+      "count": 17,
+      "plugins": [
+        {
+          "id": "local.task-board",
+          "name": "任务看板",
+          "description": "一个只读任务看板：一屏看清谁在等你批计划或回答、谁在跑、有哪些待审批、谁刚跑完。侧栏四列 + 置顶浮窗两种形态，刷新按活跃度自适应，会话清单缓存复用。点行直达会话，双击唤起主窗。全程只读，不读正文、不写文件、不联网。\r\nalt+space搜索任务看板，点击后可以呼出悬浮面板，默认置顶。",
+          "author": "",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 96,
+          "latestVersion": "0.3.9",
+          "permissions": [
+            "desktop.control",
+            "notify",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/local.task-board-0.3.9.piplug"
+        },
+        {
+          "id": "pi.bianqian",
+          "name": "便签",
+          "description": "Markdown 桌面便签：多便签管理、实时预览、任务列表勾选、荧光笔高亮与回收站。Sticky notes with Markdown preview, task lists, text highlights and recycle bin.",
+          "author": "ZY",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 97,
+          "latestVersion": "0.1.6",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "shell.openExternal",
+            "ui.panel"
+          ],
+          "package": "packages/pi.bianqian-0.1.6.piplug"
+        },
+        {
+          "id": "io.github.mafeis.layout-control",
+          "name": "Layout Control",
+          "description": "Control the conversation layout: content width (presets, custom, full-width) and side gutters, adjustable from a composer toolbar button; the choice is saved with the plugin.",
+          "author": "mafeis",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 242,
+          "latestVersion": "0.1.4",
+          "permissions": [
+            "renderer.extension"
+          ],
+          "package": "packages/io.github.mafeis.layout-control-0.1.4.piplug"
+        },
+        {
+          "id": "pi.todo",
+          "name": "Todo List",
+          "description": "The official PI-Desktop todo list with list and four-quadrant layouts, due dates, native reminders and a todo_manage agent tool for querying, adding, splitting, completing and rescheduling tasks.",
+          "author": "",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 858,
+          "latestVersion": "0.6.5",
+          "permissions": [
+            "agent.tool.register",
+            "background.service",
+            "notify",
+            "ui.panel"
+          ],
+          "package": "packages/pi.todo-0.6.5.piplug"
+        },
+        {
+          "id": "pi.prompt-enhancement",
+          "name": "Prompt Enhancement",
+          "description": "Rewrite the current Composer draft as a clearer prompt when you choose to run it.",
+          "author": "",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 1410,
+          "latestVersion": "1.3.0",
+          "permissions": [
+            "agent.complete",
+            "composer.transform",
+            "models.list",
+            "ui.panel"
+          ],
+          "package": "packages/pi.prompt-enhancement-1.3.0.piplug"
+        },
+        {
+          "id": "local.pi-markdown",
+          "name": "Pi Markdown 笔记",
+          "description": "本地 Markdown 笔记：真·所见即所得编辑（输入 # / - [ ] / > / ``` / $…$ 即出样式，Typora 风格，Milkdown Crepe）、米白/黑夜双主题切换、5 级目录与 H1-H5 大纲、297 种语言代码高亮、Mermaid 图表实时渲染、Todo 任务列表、KaTeX 公式、全局搜索（标题/内容）、导出 Markdown/HTML/图像；文件夹与笔记拖拽排序、右键操作菜单；Agent 工具 preview_file——按绝对路径以只读预览打开单个 Markdown/文本文件（无需选定目录），用户点「编辑」后可直接修改并自动写回（单文件模式，不显示文档列表）；界面语言与面板标题跟随宿主（中文/English）；数据保存在插件数据目录。",
+          "author": "Tioit-Wang",
+          "categories": [
+            "productivity",
+            "writing"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 1456,
+          "latestVersion": "0.6.0",
+          "permissions": [
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "ui.panel"
+          ],
+          "package": "packages/local.pi-markdown-0.6.0.piplug"
+        },
+        {
+          "id": "local.next-reply",
+          "name": "下一句推荐",
+          "description": "回答结束后基于近期对话智能推荐用户的下一句回复，支持 Tab 填入可编辑草稿、Esc 忽略或通过命令手动生成，完全独立运行，无需文件打开组件。",
+          "author": "RugkeyPro",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 355,
+          "latestVersion": "1.0.0",
+          "permissions": [
+            "agent.complete",
+            "composer.suggest",
+            "models.list",
+            "renderer.extension"
+          ],
+          "package": "packages/local.next-reply-1.0.0.piplug"
+        },
+        {
+          "id": "demo.hello",
+          "name": "Hello",
+          "description": "Official sample plugin with panel, command, and echo tool.",
+          "author": "PI-Desktop",
+          "categories": [
+            "official",
+            "template"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 32,
+          "latestVersion": "0.3.3",
+          "permissions": [
+            "agent.tool.register",
+            "notify",
+            "ui.panel"
+          ],
+          "package": "packages/demo.hello-0.3.3.piplug"
+        },
+        {
+          "id": "pi.scratch-calc",
+          "name": "Scratch Calculator",
+          "description": "A paper-like multi-line calculator: evaluate as you type, keep a draft history, add notes to each line, copy results or export the sheet as an image, with local draft management and dark mode.",
+          "author": "",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 193,
+          "latestVersion": "0.3.4",
+          "permissions": [
+            "ui.panel"
+          ],
+          "package": "packages/pi.scratch-calc-0.3.4.piplug"
+        },
+        {
+          "id": "demo.workspace-summary",
+          "name": "Workspace Summary",
+          "description": "Practical template plugin: scan the current workspace, summarize key files, and expose an agent tool plus isolated panel.",
+          "author": "PI-Desktop",
+          "categories": [
+            "official",
+            "productivity",
+            "template"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 24,
+          "latestVersion": "0.2.3",
+          "permissions": [
+            "agent.tool.register",
+            "clipboard.write",
+            "fs.read.workspace",
+            "notify",
+            "ui.panel"
+          ],
+          "package": "packages/demo.workspace-summary-0.2.3.piplug"
+        },
+        {
+          "id": "io.github.yoruamekaze.paste-image",
+          "name": "paste image to agent",
+          "description": "Paste an image into the composer and it becomes an attachment, instead of turning into a WeChat/QQ temp-file path.",
+          "author": "",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 29,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "renderer.extension"
+          ],
+          "package": "packages/io.github.yoruamekaze.paste-image-0.1.0.piplug"
+        },
+        {
+          "id": "pi.clipboard-history",
+          "name": "Clipboard History",
+          "description": "Capture clipboard text while PI-Desktop runs, keep 30 days of history, restore any entry with one click.",
+          "author": "",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 287,
+          "latestVersion": "0.2.0",
+          "permissions": [
+            "background.service",
+            "clipboard.read",
+            "clipboard.write",
+            "ui.panel"
+          ],
+          "package": "packages/pi.clipboard-history-0.2.0.piplug"
+        },
+        {
+          "id": "demo.workspace-notes",
+          "name": "Workspace Notes",
+          "description": "Read/write workspace notes and fetch remote snippets with explicit high-risk grants.",
+          "author": "PI-Desktop",
+          "categories": [
+            "official",
+            "productivity",
+            "template"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 25,
+          "latestVersion": "0.2.3",
+          "permissions": [
+            "agent.tool.register",
+            "clipboard.read",
+            "clipboard.write",
+            "fs.read.workspace",
+            "fs.write.workspace",
+            "net.fetch",
+            "notify",
+            "shell.openExternal",
+            "ui.panel"
+          ],
+          "package": "packages/demo.workspace-notes-0.2.3.piplug"
+        },
+        {
+          "id": "net.aiuo.session-title",
+          "name": "Session Titles",
+          "description": "Generate concise titles for new sessions with a configurable prompt, model, and thinking level.",
+          "author": "Lan",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 644,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.complete",
+            "models.list",
+            "session.autoTitle",
+            "ui.panel"
+          ],
+          "package": "packages/net.aiuo.session-title-0.1.0.piplug"
+        },
+        {
+          "id": "net.stronghe.session-title-ubuntu",
+          "name": "Ubuntu Session Titles",
+          "description": "Ubuntu-focused PI-Desktop session titles with Simplified Chinese defaults, configurable prompts and models, and protection for manual renames. An independent StrongHE fork of Lan’s Session Titles.",
+          "author": "StrongHE; upstream by Lan",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 30,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.complete",
+            "models.list",
+            "session.autoTitle",
+            "ui.panel"
+          ],
+          "package": "packages/net.stronghe.session-title-ubuntu-0.1.0.piplug"
+        },
+        {
+          "id": "ioppe.reply-annotations",
+          "name": "Reply Annotations",
+          "description": "Quote any passage of a message and answer it as a 引用 chip in the composer.",
+          "author": "ioppe",
+          "categories": [
+            "productivity",
+            "writing"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 15,
+          "latestVersion": "0.1.1",
+          "permissions": [
+            "renderer.extension"
+          ],
+          "package": "packages/ioppe.reply-annotations-0.1.1.piplug"
+        },
+        {
+          "id": "com.github.yy568821795-max.session-recorder",
+          "name": "Session Recorder",
+          "description": "Local session recorder: archiving every conversation and tool call into per-session JSONL files, marking gaps and truncation, and exporting JSONL or Markdown. Data stays on this device.",
+          "author": "yy568821795-max",
+          "categories": [
+            "productivity"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 228,
+          "latestVersion": "0.3.0",
+          "permissions": [
+            "agent.tool.register",
+            "background.service",
+            "desktop.control",
+            "ui.panel"
+          ],
+          "package": "packages/com.github.yy568821795-max.session-recorder-0.3.0.piplug"
+        }
+      ]
+    },
+    {
+      "id": "search-web",
+      "label": {
+        "en": "Search & Web",
+        "zh-CN": "联网与检索"
+      },
+      "count": 3,
+      "plugins": [
+        {
+          "id": "pi.web-access",
+          "name": "Web Access",
+          "description": "Web search, page and image fetching, stored-content retrieval, source checks, page answers, field extraction, and authenticated fetches for the agent, ported from the pi-web-access extension.",
+          "author": "PI-Desktop port of nicobailon/pi-web-access",
+          "categories": [
+            "search-web"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 563,
+          "latestVersion": "0.2.1",
+          "permissions": [
+            "agent.complete",
+            "agent.prompt.inject",
+            "agent.tool.register",
+            "keyboard.globalShortcut",
+            "net.anyHost",
+            "shell.openExternal",
+            "ui.view"
+          ],
+          "package": "packages/pi.web-access-0.2.1.piplug"
+        },
+        {
+          "id": "io.github.readon.deepseek-web",
+          "name": "DeepSeek Web",
+          "description": "Real-time web search and URL content extraction powered by DeepSeek's Search & Fetch APIs.",
+          "author": "Readon",
+          "categories": [
+            "search-web"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 641,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.extension"
+          ],
+          "package": "packages/io.github.readon.deepseek-web-0.1.0.piplug"
+        },
+        {
+          "id": "io.github.muzimu217.vision-kit",
+          "name": "Vision Kit 读图工具",
+          "description": "给 agent 一个真正能「看见」本地图片的工具：read_image 读取本地图片（png/jpg/jpeg/webp/gif，≤10MB），经工具结果 images 字段把图片作为多模态输入回传，视觉模型可直接看图分析——补上内置 Read 仅限文本的能力缺口。工作区内图片零提示读取；工作区外路径由宿主逐次授权。",
+          "author": "muzimu217",
+          "categories": [
+            "search-web"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 792,
+          "latestVersion": "0.2.0",
+          "permissions": [
+            "agent.tool.register",
+            "fs.read"
+          ],
+          "package": "packages/io.github.muzimu217.vision-kit-0.2.0.piplug"
+        }
+      ]
+    },
+    {
+      "id": "themes",
+      "label": {
+        "en": "Themes",
+        "zh-CN": "外观主题"
+      },
+      "count": 14,
+      "plugins": [
+        {
+          "id": "io.github.akshayxkill.nexus-scenic-themes",
+          "name": "Nexus Glass Scenic Themes",
+          "description": "Nexus Scenic Themes is an appearance theme pack for Pi Desktop, bringing four scenic themes from PI Desktop Nexus into the native theme system. Includes Twilight Mountains, Alpine Light, Obsidian Horizon, and Emerald Afterglow, with per-theme backdrop blur and bundled local assets. Requires Pi Desktop 0.15.8 or later. Checkout nexus at \nhttps://github.com/alphalaughs2024-netizen/PI-Desktop-Nexus",
+          "author": "Akshayxkill",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 742,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "ui.settings",
+            "ui.theme",
+            "ui.window.appearance"
+          ],
+          "package": "packages/io.github.akshayxkill.nexus-scenic-themes-0.1.0.piplug"
+        },
+        {
+          "id": "local.nebula-spectrum",
+          "name": "Nebula Spectrum",
+          "description": "A vibrant, high-tech appearance theme for PI-Desktop in three editions: a white conversation pane, a deep-ocean dark, and a near-black Onyx. All three keep the full spectrum at the window edges.",
+          "author": "LiuHongXuMaritime",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 89,
+          "latestVersion": "0.9.0",
+          "permissions": [
+            "ui.theme",
+            "ui.window.appearance"
+          ],
+          "package": "packages/local.nebula-spectrum-0.9.0.piplug"
+        },
+        {
+          "id": "adoin.sax-design-theme",
+          "name": "Sax-design Animation theme",
+          "description": "",
+          "author": "",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 594,
+          "latestVersion": "0.5.3",
+          "permissions": [
+            "renderer.extension",
+            "ui.panel",
+            "ui.theme",
+            "ui.window.appearance"
+          ],
+          "package": "packages/adoin.sax-design-theme-0.5.3.piplug"
+        },
+        {
+          "id": "io.github.b1eight.pi-desktop-claude-theme",
+          "name": "Claude Theme",
+          "description": "Unofficial Claude-inspired light and dark themes for PI-Desktop. Pure declarative CSS with ui.theme as the only permission: no scripts, no network access, no changes to host behavior.",
+          "author": "B1eight",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 1135,
+          "latestVersion": "1.2.1",
+          "permissions": [
+            "ui.theme"
+          ],
+          "package": "packages/io.github.b1eight.pi-desktop-claude-theme-1.2.1.piplug"
+        },
+        {
+          "id": "local.miku-theme",
+          "name": "Miku-pi-desktop",
+          "description": "一款为 PI-Desktop 打造的皮肤主题插件，以初音未来（Hatsune Miku）为设计灵感，提供 亮色 与 暗色 两套完整主题。\r\n打开 PI-Desktop 的 设置 → 外观 → 主题。\r\n在主题列表中选择：\r\nSnow Miku（初音 · 亮） —— 启用亮色主题；\r\nCyber Diva（初音 · 暗） —— 启用暗色主题。",
+          "author": "cainiao0502",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 855,
+          "latestVersion": "1.0.1",
+          "permissions": [
+            "ui.panel",
+            "ui.theme",
+            "ui.window.appearance"
+          ],
+          "package": "packages/local.miku-theme-1.0.1.piplug"
+        },
+        {
+          "id": "io.github.jeasonloop.theme-craftdesk",
+          "name": "pi-theme-craftdesk",
+          "description": "一款mc风格的pi-desktop主题",
+          "author": "",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 639,
+          "latestVersion": "1.4.9",
+          "permissions": [
+            "ui.panel",
+            "ui.theme"
+          ],
+          "package": "packages/io.github.jeasonloop.theme-craftdesk-1.4.9.piplug"
+        },
+        {
+          "id": "pi.theme.opencode",
+          "name": "OpenCode Theme",
+          "description": "Pixel-perfect port of the official OpenCode palette (anomalyco/opencode): #9d7cd8 violet headings, #7fd88f mint code, #f5a742 amber highlights, and monospace typography.",
+          "author": "",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 938,
+          "latestVersion": "1.2.0",
+          "permissions": [
+            "ui.theme"
+          ],
+          "package": "packages/pi.theme.opencode-1.2.0.piplug"
+        },
+        {
+          "id": "pi.theme.studio",
+          "name": "Theme Studio",
+          "description": "PI-Desktop theme studio: 5 built-in palettes, visual editing of all 56 --ds-* tokens and 7 background regions (window, sidebar, chat, dock, titlebar, thread, composer) with fills, gradients, local PNG images, blur and radius. The preview is a faithful replica of the real window, contrast is checked live (WCAG 2.1), and image backgrounds are referenced by absolute path so saving never reloads the plugin. Also ships four Agent tools, so a theme can be created from a sentence.",
+          "author": "",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 2127,
+          "latestVersion": "1.5.0",
+          "permissions": [
+            "agent.tool.register",
+            "fs.read",
+            "ui.panel",
+            "ui.theme",
+            "ui.view"
+          ],
+          "package": "packages/pi.theme.studio-1.5.0.piplug"
+        },
+        {
+          "id": "pi.obsidian-theme",
+          "name": "Obsidian Theme",
+          "description": "A deep blue-teal global theme tuned to a measured reference: surfaces lifted from #0F1B26 to #223648, hierarchy carried by 1px #2A4054 hairlines rather than glow, a solid #1B4F53 selection state, and a four-step text scale that takes body prose from 17:1 down to 11:1. Styling only — no features.",
+          "author": "ily55421",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 184,
+          "latestVersion": "3.0.0",
+          "permissions": [
+            "ui.panel",
+            "ui.theme"
+          ],
+          "package": "packages/pi.obsidian-theme-3.0.0.piplug"
+        },
+        {
+          "id": "io.github.muzimu217.theme-forge",
+          "name": "Theme Forge 主题工坊",
+          "description": "给 agent 的 AI 主题工作台：用一句自然语言描述想要的样子，agent 生成主题 CSS 并经运行时主题注册表实时应用到整个应用——即见即所得，不满意就继续改，满意后一键导出 CSS。内置主题列表/移除/一键恢复系统主题，全部经宿主主题策略消毒，零出网、零文件访问。",
+          "author": "muzimu217",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 334,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.tool.register",
+            "clipboard.write",
+            "ui.theme"
+          ],
+          "package": "packages/io.github.muzimu217.theme-forge-0.1.0.piplug"
+        },
+        {
+          "id": "io.github.xelzsss.macos-classic-theme",
+          "name": "Mac OS Classic Theme",
+          "description": "Theme plugins for PI-Desktop, ported from huacnlee/zed-theme-macos-classic",
+          "author": "XELZSSS",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 81,
+          "latestVersion": "1.3.0",
+          "permissions": [
+            "ui.theme",
+            "ui.window.appearance"
+          ],
+          "package": "packages/io.github.xelzsss.macos-classic-theme-1.3.0.piplug"
+        },
+        {
+          "id": "local.starry-bus-theme",
+          "name": "Starry Bus Theme",
+          "description": "Starry Bus glassmorphic theme pack for PI-Desktop with automatic OS light/dark theme switching between Starry Bus Night and Starry Bus Day.",
+          "author": "yuehan1228",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 258,
+          "latestVersion": "1.1.1",
+          "permissions": [
+            "ui.panel",
+            "ui.theme"
+          ],
+          "package": "packages/local.starry-bus-theme-1.1.1.piplug"
+        },
+        {
+          "id": "pi.parchment",
+          "name": "Parchment Theme",
+          "description": "A warm parchment global theme: cream paper background with a faint grid, ink-colored user bubbles, paper assistant cards, and monospace meta lines. No features beyond styling.",
+          "author": "pkmcenter",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 254,
+          "latestVersion": "1.0.4",
+          "permissions": [
+            "ui.panel",
+            "ui.theme"
+          ],
+          "package": "packages/pi.parchment-1.0.4.piplug"
+        },
+        {
+          "id": "io.github.eonova.theme-dracula",
+          "name": "Dracula Theme",
+          "description": "A pure PI-Desktop theme plugin: applies the classic Dracula palette to the whole app. No panel, no commands.",
+          "author": "Eonova",
+          "categories": [
+            "themes"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 705,
+          "latestVersion": "0.5.0",
+          "permissions": [
+            "ui.theme"
+          ],
+          "package": "packages/io.github.eonova.theme-dracula-0.5.0.piplug"
+        }
+      ]
+    },
+    {
+      "id": "usage-analytics",
+      "label": {
+        "en": "Usage & Analytics",
+        "zh-CN": "用量与统计"
+      },
+      "count": 10,
+      "plugins": [
+        {
+          "id": "com.dragonnahs.session-usage-toolbar",
+          "name": "Session Usage Toolbar",
+          "description": "在 PI-Desktop 输入框工具栏放一个用量图标，点开即看当前会话的 Token 消耗。",
+          "author": "",
+          "categories": [
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 125,
+          "latestVersion": "0.3.0",
+          "permissions": [
+            "renderer.extension",
+            "usage.read"
+          ],
+          "package": "packages/com.dragonnahs.session-usage-toolbar-0.3.0.piplug"
+        },
+        {
+          "id": "io.github.muzimu217.usage-dashboard",
+          "name": "Usage Dashboard",
+          "description": "A native PI-Desktop usage dashboard built on the official read-only usage contract (pi.usage.listTurns): 365-day activity heatmap, model-share donut, daily trend lines, top sessions and streaks, in a light and dark panel.",
+          "author": "muzimu217",
+          "categories": [
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 1341,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "ui.panel",
+            "usage.read"
+          ],
+          "package": "packages/io.github.muzimu217.usage-dashboard-0.1.0.piplug"
+        },
+        {
+          "id": "local.igniter",
+          "name": "点灯人",
+          "description": "按时点灯：每个 5 小时额度窗口一重置，就点亮下一个窗口。",
+          "author": "",
+          "categories": [
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 56,
+          "latestVersion": "0.1.0",
+          "permissions": [
+            "agent.complete",
+            "background.service",
+            "models.list",
+            "net.anyHost",
+            "net.fetch",
+            "notify",
+            "ui.panel"
+          ],
+          "package": "packages/local.igniter-0.1.0.piplug"
+        },
+        {
+          "id": "cc.mcii.session-usage",
+          "name": "会话用量",
+          "description": "在输入框输入 /usage，查看当前会话的输入、输出、缓存命中、缓存创建和命中率。",
+          "author": "LectWolf",
+          "categories": [
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 1197,
+          "latestVersion": "1.0.1",
+          "permissions": [
+            "ui.panel"
+          ],
+          "package": "packages/cc.mcii.session-usage-1.0.1.piplug"
+        },
+        {
+          "id": "io.github.techd81.pi-desktop-usage",
+          "name": "Usage Statistics",
+          "description": "Token usage and cost for PI-Desktop and the Pi CLI in one local panel, with the two sources kept apart.",
+          "author": "Techd81",
+          "categories": [
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 452,
+          "latestVersion": "0.1.4",
+          "permissions": [
+            "desktop.control",
+            "keyboard.globalShortcut",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/io.github.techd81.pi-desktop-usage-0.1.4.piplug"
+        },
+        {
+          "id": "io.github.czp0312.subscription-quota",
+          "name": "订阅额度",
+          "description": "在工作面板中可视化订阅账号的剩余额度：Anthropic (Claude Pro/Max)、OpenAI (ChatGPT Plus/Pro)、GitHub Copilot、OpenRouter 等，按 5 小时 / 每周 / 每月 / 余额窗口显示剩余百分比、重置倒计时与进度条（绿=剩余、灰=已用）。只显示本机已登录的账号。",
+          "author": "czp0312",
+          "categories": [
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 683,
+          "latestVersion": "0.4.2",
+          "permissions": [
+            "net.fetch",
+            "shell.openExternal",
+            "ui.panel",
+            "ui.view"
+          ],
+          "package": "packages/io.github.czp0312.subscription-quota-0.4.2.piplug"
+        },
+        {
+          "id": "io.github.caopengfei.opencode-quota",
+          "name": "OpenCode Quota",
+          "description": "OpenCode Go subscription quota in a compact panel: rolling 5-hour, weekly and monthly allowance left, with reset times. Read-only, one endpoint, English and Simplified Chinese.",
+          "author": "caopengfei",
+          "categories": [
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 179,
+          "latestVersion": "0.3.1",
+          "permissions": [
+            "models.list",
+            "net.fetch",
+            "ui.panel"
+          ],
+          "package": "packages/io.github.caopengfei.opencode-quota-0.3.1.piplug"
+        },
+        {
+          "id": "pi.token-insights",
+          "name": "Token Insights",
+          "description": "A private local dashboard for the tokens you spend across PI-Desktop, Claude Code, Codex and OpenCode: follows the app's theme and language, filters by tool, model, provider, date range or keyword, and keeps a streak and milestone worth looking at.",
+          "author": "PI-Desktop",
+          "categories": [
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 2449,
+          "latestVersion": "0.4.8",
+          "permissions": [
+            "agent.tool.register",
+            "ui.panel"
+          ],
+          "package": "packages/pi.token-insights-0.4.8.piplug"
+        },
+        {
+          "id": "bone.token.statistics",
+          "name": "Token用量统计",
+          "description": "跨项目、模型和会话查看 PI-Desktop 的 Token 用量，支持每日趋势、活动热力图、CSV 导出及自定义单价成本估算。只读取已完成轮次计数和项目元数据，不读取对话正文。",
+          "author": "taokoplay",
+          "categories": [
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 302,
+          "latestVersion": "0.2.7",
+          "permissions": [
+            "desktop.control",
+            "net.fetch",
+            "ui.view",
+            "usage.read"
+          ],
+          "package": "packages/bone.token.statistics-0.2.7.piplug"
+        },
+        {
+          "id": "io.github.new-beginner.session-usage",
+          "name": "Session Usage Plus",
+          "description": "Session usage in the right work panel, automatically following the visible conversation. /usage refreshes the current conversation without opening a window.",
+          "author": "new-Beginner (fork of LectWolf)",
+          "categories": [
+            "usage-analytics"
+          ],
+          "verified": false,
+          "trust": "community",
+          "downloads": 649,
+          "latestVersion": "1.6.4",
+          "permissions": [
+            "renderer.extension",
+            "ui.view"
+          ],
+          "package": "packages/io.github.new-beginner.session-usage-1.6.4.piplug"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "label": {
+        "en": "Writing & Docs",
+        "zh-CN": "写作与文档"
+      },
+      "count": 0,
+      "plugins": []
+    }
+  ]
+}
