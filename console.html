@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Trail 扩展市场 · 控制台</title>
+<style>
+  :root{
+    --bg:#08090c;--panel:#101218;--line:#22262f;--text:#e7e9ee;--dim:#8b93a5;
+    --acc:#7c5cff;--ok:#2fd18b;--err:#ff6b6b;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:14px/1.6 -apple-system,"Segoe UI",system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  header{display:flex;align-items:center;gap:14px;padding:16px 24px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(8,9,12,.92);backdrop-filter:blur(10px);z-index:9}
+  header h1{font-size:15px;margin:0;font-weight:600;letter-spacing:.3px}
+  header span.tag{font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:2px 9px}
+  main{max-width:1080px;margin:0 auto;padding:24px}
+  .tabs{display:flex;gap:6px;margin-bottom:22px;flex-wrap:wrap}
+  .tab{padding:7px 15px;border:1px solid var(--line);border-radius:9px;color:var(--dim);cursor:pointer;font-size:13px;user-select:none}
+  .tab.active{color:#fff;border-color:#3b3170;background:#191434}
+  .view{display:none}.view.active{display:block}
+  .card{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:20px;margin-bottom:18px}
+  .card h2{font-size:13px;margin:0 0 14px;color:var(--dim);font-weight:600;letter-spacing:.4px;text-transform:uppercase}
+  label{display:block;font-size:12px;color:var(--dim);margin:12px 0 6px}
+  input,select,textarea{width:100%;background:#0b0d12;border:1px solid var(--line);color:var(--text);border-radius:9px;padding:10px 12px;font:inherit;outline:none}
+  input:focus,select:focus,textarea:focus{border-color:#4a3f8f}
+  textarea{min-height:74px;resize:vertical}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .btn{border:1px solid var(--line);background:#151822;color:var(--text);padding:9px 16px;border-radius:9px;cursor:pointer;font:inherit}
+  .btn:hover{border-color:#3a3f4d}
+  .btn.primary{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+  .btn:disabled{opacity:.5;cursor:not-allowed}
+  .actions{margin-top:16px;display:flex;gap:10px;align-items:center}
+  .status{margin-top:12px;font-size:13px;min-height:20px;color:var(--dim);white-space:pre-wrap}
+  .status.ok{color:var(--ok)}.status.err{color:var(--err)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .stat{border:1px solid var(--line);border-radius:12px;padding:16px;background:#0c0e14}
+  .stat b{display:block;font-size:24px;font-weight:700;letter-spacing:-.5px}
+  .stat span{font-size:12px;color:var(--dim)}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+  th{color:var(--dim);font-weight:500;font-size:12px}
+  code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#a99cff}
+  .hint{font-size:12px;color:var(--dim);line-height:1.7}
+  a{color:#9d8bff}
+  .pill{font-size:11px;border:1px solid var(--line);border-radius:99px;padding:1px 8px;color:var(--dim)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Trail 扩展市场 · 控制台</h1>
+  <span class="tag" id="who">未连接</span>
+</header>
+<main>
+  <div class="tabs">
+    <div class="tab active" data-view="overview">概览</div>
+    <div class="tab" data-view="publish">发布版本</div>
+    <div class="tab" data-view="plugins">插件列表</div>
+    <div class="tab" data-view="config">连接设置</div>
+  </div>
+
+  <section class="view active" id="view-overview">
+    <div class="stats">
+      <div class="stat"><b id="sPlugins">–</b><span>插件</span></div>
+      <div class="stat"><b id="sVersions">–</b><span>版本</span></div>
+      <div class="stat"><b id="sDownloads">–</b><span>累计下载</span></div>
+      <div class="stat"><b id="sCategories">–</b><span>分类</span></div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h2>这里做什么</h2>
+      <p class="hint">控制台直接读写 GitHub 仓库 <code id="repoLabel">CharonZou/trail-plugin-market</code> 的 <code>catalog.json</code>，包文件放在 <code>packages/</code> 目录。不需要服务器：你填一个 GitHub Token（repo 权限），页面就具备发版权限。站点发布后立刻能看到新插件。</p>
+    </div>
+  </section>
+
+  <section class="view" id="view-publish">
+    <div class="card">
+      <h2>发布新版本</h2>
+      <div class="row">
+        <div><label>插件</label><select id="vPlugin"></select></div>
+        <div><label>版本号</label><input id="vVersion" placeholder="1.0.0" /></div>
+      </div>
+      <div class="row">
+        <div><label>最低 Trail 版本</label><input id="vMin" placeholder="1.0.0（可留空）" /></div>
+        <div><label>权限（JSON 数组）</label><input id="vPerm" placeholder='["network"]' /></div>
+      </div>
+      <label>更新说明</label>
+      <textarea id="vLog" placeholder="这次改了什么"></textarea>
+      <label>包文件（.piplug / .zip）</label>
+      <input id="vFile" type="file" accept=".piplug,.zip" />
+      <div class="actions"><button class="btn primary" id="publishVersion">上传并发布</button></div>
+      <div class="status" id="publishStatus"></div>
+    </div>
+  </section>
+
+  <section class="view" id="view-plugins">
+    <div class="card">
+      <h2>新建插件</h2>
+      <div class="row">
+        <div><label>插件 id（小写，唯一）</label><input id="pId" placeholder="hello-trail" /></div>
+        <div><label>名称</label><input id="pName" placeholder="Hello Trail" /></div>
+      </div>
+      <label>简介</label>
+      <textarea id="pDesc" placeholder="一句话说明这个插件做什么"></textarea>
+      <div class="row">
+        <div><label>分类（逗号分隔）</label><input id="pCats" placeholder="productivity,developer-tools" /></div>
+        <div><label>仓库地址（可留空）</label><input id="pRepo" placeholder="https://github.com/..." /></div>
+      </div>
+      <div class="actions"><button class="btn primary" id="createPlugin">创建</button></div>
+      <div class="status" id="createStatus"></div>
+    </div>
+    <div class="card">
+      <h2>全部插件</h2>
+      <input id="search" placeholder="搜索 id 或名称" />
+      <div style="overflow:auto;margin-top:12px">
+        <table><thead><tr><th>id</th><th>名称</th><th>版本</th><th>下载</th><th>分类</th></tr></thead><tbody id="pluginRows"></tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-config">
+    <div class="card">
+      <h2>连接设置</h2>
+      <label>GitHub Token（需要 repo 权限，只存本机 localStorage）</label>
+      <input id="token" type="password" placeholder="ghp_… 或 github_pat_…" />
+      <div class="row">
+        <div><label>仓库 owner</label><input id="owner" value="CharonZou" /></div>
+        <div><label>仓库名</label><input id="repo" value="trail-plugin-market" /></div>
+      </div>
+      <p class="hint">在 GitHub → Settings → Developer settings → Personal access tokens 生成，勾选 <code>repo</code>（fine-grained token 则给这个仓库 Contents 读写权限）。Token 不会离开浏览器，所有请求直接发到 <code>api.github.com</code>。</p>
+      <div class="actions">
+        <button class="btn primary" id="saveConfig">保存并验证</button>
+        <button class="btn" id="clearConfig">清除</button>
+      </div>
+      <div class="status" id="configStatus"></div>
+    </div>
+  </section>
+</main>
+
+<script>
+(function () {
+  var LS = { token: 'trail.gh.token', owner: 'trail.gh.owner', repo: 'trail.gh.repo' };
+  var state = {
+    token: localStorage.getItem(LS.token) || '',
+    owner: localStorage.getItem(LS.owner) || 'CharonZou',
+    repo: localStorage.getItem(LS.repo) || 'trail-plugin-market',
+    catalog: null,
+    sha: null,
+  };
+
+  function $(id) { return document.getElementById(id); }
+  function setStatus(el, text, kind) {
+    el.textContent = text || '';
+    el.className = 'status' + (kind ? ' ' + kind : '');
+  }
+  function api(path) {
+    return 'https://api.github.com/repos/' + state.owner + '/' + state.repo + path;
+  }
+  function headers(extra) {
+    return Object.assign({
+      authorization: 'Bearer ' + state.token,
+      accept: 'application/vnd.github+json',
+    }, extra || {});
+  }
+
+  function b64encode(bytes) {
+    var s = '';
+    var chunk = 0x8000;
+    for (var i = 0; i < bytes.length; i += chunk) {
+      s += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+    }
+    return btoa(s);
+  }
+  function b64decode(str) {
+    var bin = atob(String(str).replace(/\s/g, ''));
+    var out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  async function sha256Hex(bytes) {
+    var buf = await crypto.subtle.digest('SHA-256', bytes);
+    return Array.from(new Uint8Array(buf)).map(function (b) { return b.toString(16).padStart(2, '0'); }).join('');
+  }
+
+  /* ---------- 目录读写 ---------- */
+
+  async function loadCatalog() {
+    if (!state.token) throw new Error('先在「连接设置」里填 GitHub Token');
+    var res = await fetch(api('/contents/catalog.json?ref=main'), { headers: headers() });
+    if (!res.ok) throw new Error('读取 catalog.json 失败：HTTP ' + res.status);
+    var file = await res.json();
+    state.sha = file.sha;
+    state.catalog = JSON.parse(new TextDecoder().decode(b64decode(file.content)));
+    return state.catalog;
+  }
+
+  async function saveCatalog(message) {
+    var body = {
+      message: message,
+      content: b64encode(new TextEncoder().encode(JSON.stringify(state.catalog))),
+      sha: state.sha,
+      branch: 'main',
+    };
+    var res = await fetch(api('/contents/catalog.json'), {
+      method: 'PUT',
+      headers: headers({ 'content-type': 'application/json' }),
+      body: JSON.stringify(body),
+    });
+    var data = await res.json();
+    if (!res.ok) throw new Error('写入 catalog.json 失败：' + (data.message || res.status));
+    state.sha = data.content.sha;
+    return data;
+  }
+
+  async function uploadPackage(name, bytes) {
+    var res = await fetch(api('/contents/packages/' + encodeURIComponent(name)), {
+      method: 'PUT',
+      headers: headers({ 'content-type': 'application/json' }),
+      body: JSON.stringify({ message: 'chore(packages): add ' + name, content: b64encode(bytes), branch: 'main' }),
+    });
+    var data = await res.json();
+    if (!res.ok && res.status !== 422) throw new Error('上传包失败：' + (data.message || res.status));
+    return 'packages/' + name;
+  }
+
+  /* ---------- 渲染 ---------- */
+
+  function summarize() {
+    var cat = state.catalog || { plugins: [] };
+    var plugins = cat.plugins || [];
+    var versions = plugins.reduce(function (n, p) { return n + (p.versions || []).length; }, 0);
+    var downloads = plugins.reduce(function (n, p) { return n + (Number(p.downloads) || 0); }, 0);
+    var cats = {};
+    plugins.forEach(function (p) { (p.categories || []).forEach(function (c) { cats[c] = 1; }); });
+    $('sPlugins').textContent = plugins.length;
+    $('sVersions').textContent = versions;
+    $('sDownloads').textContent = downloads >= 10000 ? (downloads / 10000).toFixed(1) + '万' : downloads;
+    $('sCategories').textContent = Object.keys(cats).length;
+
+    var sel = $('vPlugin');
+    var keep = sel.value;
+    sel.innerHTML = plugins.slice().sort(function (a, b) { return a.id.localeCompare(b.id); })
+      .map(function (p) { return '<option value="' + p.id + '">' + p.id + ' · ' + (p.name || '') + '</option>'; }).join('');
+    if (keep) sel.value = keep;
+
+    renderRows(plugins, '');
+  }
+
+  function renderRows(plugins, q) {
+    var list = plugins.filter(function (p) {
+      if (!q) return true;
+      var s = (p.id + ' ' + (p.name || '')).toLowerCase();
+      return s.indexOf(q.toLowerCase()) >= 0;
+    });
+    $('pluginRows').innerHTML = list.slice(0, 200).map(function (p) {
+      return '<tr><td><code>' + p.id + '</code></td><td>' + (p.name || '') + '</td><td>' +
+        (p.versions || []).length + '</td><td>' + (p.downloads || 0) + '</td><td>' +
+        (p.categories || []).join(', ') + '</td></tr>';
+    }).join('') || '<tr><td colspan="5" style="color:#8b93a5">没有匹配的插件</td></tr>';
+  }
+
+  function markConnected(login) {
+    $('who').textContent = login ? '已连接 ' + login : '未连接';
+    $('repoLabel').textContent = state.owner + '/' + state.repo;
+  }
+
+  /* ---------- 交互 ---------- */
+
+  document.querySelectorAll('.tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      document.querySelectorAll('.tab').forEach(function (t) { t.classList.remove('active'); });
+      document.querySelectorAll('.view').forEach(function (v) { v.classList.remove('active'); });
+      tab.classList.add('active');
+      $('view-' + tab.dataset.view).classList.add('active');
+    });
+  });
+
+  $('saveConfig').addEventListener('click', async function () {
+    var st = $('configStatus');
+    state.token = $('token').value.trim();
+    state.owner = $('owner').value.trim() || 'CharonZou';
+    state.repo = $('repo').value.trim() || 'trail-plugin-market';
+    if (!state.token) return setStatus(st, 'Token 不能为空', 'err');
+    localStorage.setItem(LS.token, state.token);
+    localStorage.setItem(LS.owner, state.owner);
+    localStorage.setItem(LS.repo, state.repo);
+    setStatus(st, '验证中…');
+    try {
+      var me = await fetch('https://api.github.com/user', { headers: headers() });
+      if (!me.ok) throw new Error('Token 无效或没有权限（HTTP ' + me.status + '）');
+      var user = await me.json();
+      await loadCatalog();
+      summarize();
+      markConnected(user.login);
+      setStatus(st, '连接成功：' + user.login + ' · catalog 里已有 ' + (state.catalog.plugins || []).length + ' 个插件', 'ok');
+    } catch (err) {
+      setStatus(st, '失败：' + err.message, 'err');
+    }
+  });
+
+  $('clearConfig').addEventListener('click', function () {
+    Object.values(LS).forEach(function (k) { localStorage.removeItem(k); });
+    state.token = '';
+    state.catalog = null;
+    markConnected('');
+    setStatus($('configStatus'), '已清除本机保存的 Token');
+    $('sPlugins').textContent = '–';
+    $('sVersions').textContent = '–';
+    $('sDownloads').textContent = '–';
+    $('sCategories').textContent = '–';
+    $('pluginRows').innerHTML = '';
+    $('vPlugin').innerHTML = '';
+  });
+
+  $('createPlugin').addEventListener('click', async function () {
+    var st = $('createStatus');
+    try {
+      var id = $('pId').value.trim();
+      var name = $('pName').value.trim();
+      if (!/^[a-z0-9][a-z0-9._-]{2,63}$/.test(id)) throw new Error('id 只能是小写字母、数字、点、下划线、连字符，3–64 位');
+      if (!name) throw new Error('名称不能为空');
+      setStatus(st, '提交中…');
+      var cat = state.catalog || (await loadCatalog());
+      if ((cat.plugins || []).some(function (p) { return p.id === id; })) throw new Error('这个 id 已经存在');
+      cat.plugins = (cat.plugins || []).concat([{
+        id: id,
+        name: name,
+        description: $('pDesc').value.trim(),
+        author: state.owner,
+        publisherId: state.owner,
+        categories: $('pCats').value.split(',').map(function (s) { return s.trim(); }).filter(Boolean),
+        repository: $('pRepo').value.trim() || null,
+        verified: false,
+        trust: 'community',
+        downloads: 0,
+        versions: [],
+      }]);
+      cat.updatedAt = new Date().toISOString();
+      await saveCatalog('feat(catalog): add plugin ' + id);
+      summarize();
+      setStatus(st, '创建成功：' + id + '，去「发布版本」传第一个包', 'ok');
+      $('pId').value = ''; $('pName').value = ''; $('pDesc').value = '';
+    } catch (err) {
+      setStatus(st, '失败：' + err.message, 'err');
+    }
+  });
+
+  $('publishVersion').addEventListener('click', async function () {
+    var st = $('publishStatus');
+    var btn = $('publishVersion');
+    try {
+      var file = $('vFile').files[0];
+      if (!file) throw new Error('先选一个包文件');
+      var pluginId = $('vPlugin').value;
+      var version = $('vVersion').value.trim();
+      if (!pluginId) throw new Error('先选插件');
+      if (!/^\d+\.\d+\.\d+([-+][0-9A-Za-z.-]+)?$/.test(version)) throw new Error('版本号要像 1.0.0');
+      var permRaw = $('vPerm').value.trim();
+      var permissions = [];
+      if (permRaw) {
+        try { permissions = JSON.parse(permRaw); } catch (e) { throw new Error('权限要写成 JSON 数组'); }
+      }
+
+      btn.disabled = true;
+      setStatus(st, '读取文件…');
+      var bytes = new Uint8Array(await file.arrayBuffer());
+      var cat = state.catalog || (await loadCatalog());
+      var plugin = (cat.plugins || []).find(function (p) { return p.id === pluginId; });
+      if (!plugin) throw new Error('插件不存在');
+      if ((plugin.versions || []).some(function (v) { return v.version === version; })) throw new Error('这个版本号已经发过了');
+
+      setStatus(st, '上传包（' + (bytes.length / 1024).toFixed(0) + ' KB）…');
+      var url = await uploadPackage(pluginId + '-' + version + '.piplug', bytes);
+
+      setStatus(st, '计算校验值并更新 catalog…');
+      var digest = await sha256Hex(bytes);
+      plugin.versions = (plugin.versions || []).concat([{
+        version: version,
+        publishedAt: new Date().toISOString(),
+        changelog: $('vLog').value.trim() || null,
+        minPiDesktop: $('vMin').value.trim() || null,
+        permissions: permissions,
+        shasum: digest,
+        sizeBytes: bytes.length,
+        url: url,
+      }]);
+      cat.updatedAt = new Date().toISOString();
+      await saveCatalog('feat(catalog): publish ' + pluginId + ' ' + version);
+
+      summarize();
+      setStatus(st, '发布成功：' + pluginId + ' ' + version + '\nsha256 ' + digest, 'ok');
+      $('vVersion').value = ''; $('vLog').value = ''; $('vFile').value = '';
+    } catch (err) {
+      setStatus(st, '失败：' + err.message, 'err');
+    } finally {
+      btn.disabled = false;
+    }
+  });
+
+  $('search').addEventListener('input', function () {
+    renderRows((state.catalog && state.catalog.plugins) || [], $('search').value);
+  });
+
+  /* ---------- 启动 ---------- */
+  $('token').value = state.token;
+  $('owner').value = state.owner;
+  $('repo').value = state.repo;
+  markConnected('');
+  if (state.token) {
+    loadCatalog().then(function () { summarize(); return fetch('https://api.github.com/user', { headers: headers() }); })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (u) { if (u) markConnected(u.login); })
+      .catch(function () { markConnected(''); });
+  }
+})();
+</script>
+</body>
+</html>
