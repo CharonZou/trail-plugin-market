@@ -6,6 +6,9 @@ The catalog this repository publishes is the marketplace source the Trail
 desktop client reads. Packages are served from this repository over the raw
 GitHub host, and every install is verified against the SHA-256 in the catalog.
 
+**市场地址 / Market URL:** https://charonzou.github.io/trail-plugin-market/catalog.json
+（页面在浏览器里直接 `fetch('./catalog.json')`，不依赖 raw.githubusercontent 的 CORS。）
+
 - 扩展总数 / Plugins: **136**
 - 分类 / Categories: **13**（每个扩展可属多个分类，其中 42 个跨类）
 - 目录 / Catalog: [`catalog.json`](./catalog.json)
@@ -25,6 +28,27 @@ VERIFY   versions[].shasum  (SHA-256)
 
 `catalog.json` 声明 `artifactBaseUrl`，包地址保持相对路径，因此换域名或迁对象存储
 只需改这一处，136 条记录不用动。
+
+## 站点 / The site
+
+GitHub Pages 直接从 `main` 根目录发布，没有构建步骤：
+
+```text
+index.html          商店页（中文/英文，跟随浏览器语言，可手动切换）
+assets/site.css     设计令牌、卡片、抽屉、深色模式
+assets/site.js      读取 catalog.json 渲染检索/筛选/排序/详情，无框架
+404.html            未命中页面
+.nojekyll           让 Pages 原样发布静态文件
+```
+
+站点完全由 `catalog.json` 驱动：分类、数量、下载量、版本、权限与更新说明都来自目录本身，
+镜像更新后页面无需改动。本地预览：
+
+```bash
+node -e "require('http').createServer((q,s)=>require('fs').readFile('.'+(q.url==='/'?'/index.html':q.url),(e,b)=>{s.writeHead(e?404:200);s.end(b)})).listen(8788)"
+# http://127.0.0.1:8788/
+```
+
 
 ## 分类目录 / Categories
 
@@ -50,13 +74,16 @@ catalog 里 `plugins[].categories` 统计，跨类扩展会在多行重复计数
 ## 目录结构 / Layout
 
 ```text
+├── index.html            # 市场站点：检索/筛选/排序/详情抽屉，深色随系统
+├── assets/               # site.css · site.js · favicon.svg
+├── console.html          # 纯前端后台：直连 GitHub API 发版
+├── 404.html              # 未命中页面
+├── .nojekyll             # 让 Pages 原样发布静态文件，不走 Jekyll
 ├── catalog.json          # 客户端契约：136 条，包地址相对 artifactBaseUrl
 ├── catalog.raw.json      # 上游原始目录（绝对 URL 备份）
 ├── index.json            # 按分类聚合的机器可读索引
 ├── packages/             # 全部 .piplug 插件包（zip），合计约 144 MiB
 ├── categories/<id>/      # 每个分类的清单 README
-├── index.html            # 市场站点（GitHub Pages）
-├── console.html          # 纯前端后台：直连 GitHub API 发版
 └── build-index.mjs       # 生成 index.json 与分类清单
 ```
 
