@@ -18,6 +18,8 @@ GitHub host, and every install is verified against the SHA-256 in the catalog.
 - 后台 / Console: [`console.html`](./console.html)
 - 上游镜像 / Upstream: <https://github.com/vastsa/pi-desktop-plugins>
 
+![全部 136 个扩展的标识](./assets/plugin-wall.svg)
+
 ## 客户端接入 / Client
 
 ```text
@@ -71,6 +73,76 @@ node -e "require('http').createServer((q,s)=>require('fs').readFile('.'+(q.url==
 另有两个不带标签的内部分类 id：`official`（3）、`template`（3）。分类计数按
 catalog 里 `plugins[].categories` 统计，跨类扩展会在多行重复计数。
 
+## 插件标识 / Plugin marks
+
+上游插件几乎都没有自带图标，所以这里的标识全部由目录自身推导，不依赖外部美术资源：
+主分类决定色系（`agents-workflow` 紫、`developer-tools` 靛蓝、`themes` 品红……），
+插件名与 id 里的关键词决定字形（编排、Bot、终端、搜索、笔记、盾牌等 16 种），
+id 哈希再做 ±12° 色相微调，保证同分类内相邻插件不撞色。
+
+每个插件都有独立的 128×128 SVG：`assets/logos/plugins/<plugin-id>.svg`，
+可直接用在客户端列表、文档或第三方页面上。分类长图由 `build-logos.mjs` 生成，
+目录更新后重跑即可：
+
+```bash
+node build-logos.mjs   # 读取 catalog.json → assets/logos/ 与 assets/plugin-wall.svg
+```
+
+同一个插件可能出现在多个分类条里（跨类计数与上面的分类表一致），
+图标本身在各处保持一致。
+
+### 智能体与工作流 / Agents & Workflow · 22
+
+![智能体与工作流插件标识](./assets/logos/agents-workflow.svg)
+
+### 模型与供应商 / Models & Providers · 13
+
+![模型与供应商插件标识](./assets/logos/ai-models.svg)
+
+### 桌面与系统 / Desktop & System · 16
+
+![桌面与系统插件标识](./assets/logos/desktop-system.svg)
+
+### 开发工具 / Developer Tools · 32
+
+![开发工具插件标识](./assets/logos/developer-tools.svg)
+
+### 娱乐休闲 / Fun · 1
+
+![娱乐休闲插件标识](./assets/logos/fun.svg)
+
+### 第三方接入 / Integrations · 11
+
+![第三方接入插件标识](./assets/logos/integrations.svg)
+
+### 媒体与创意 / Media & Creative · 5
+
+![媒体与创意插件标识](./assets/logos/media-creative.svg)
+
+### 记忆与知识库 / Memory & Knowledge · 15
+
+![记忆与知识库插件标识](./assets/logos/memory-knowledge.svg)
+
+### 效率工具 / Productivity · 27
+
+![效率工具插件标识](./assets/logos/productivity.svg)
+
+### 联网与检索 / Search & Web · 4
+
+![联网与检索插件标识](./assets/logos/search-web.svg)
+
+### 外观主题 / Themes · 15
+
+![外观主题插件标识](./assets/logos/themes.svg)
+
+### 用量与统计 / Usage & Analytics · 12
+
+![用量与统计插件标识](./assets/logos/usage-analytics.svg)
+
+### 写作与文档 / Writing & Docs · 4
+
+![写作与文档插件标识](./assets/logos/writing.svg)
+
 ## 目录结构 / Layout
 
 ```text
@@ -83,8 +155,11 @@ catalog 里 `plugins[].categories` 统计，跨类扩展会在多行重复计数
 ├── catalog.raw.json      # 上游原始目录（绝对 URL 备份）
 ├── index.json            # 按分类聚合的机器可读索引
 ├── packages/             # 全部 .piplug 插件包（zip），合计约 144 MiB
+├── assets/logos/         # 分类标识长图 + plugins/ 下 136 个单插件 SVG
+├── assets/plugin-wall.svg # README 顶部的总览墙
 ├── categories/<id>/      # 每个分类的清单 README
-└── build-index.mjs       # 生成 index.json 与分类清单
+├── build-index.mjs       # 生成 index.json 与分类清单
+└── build-logos.mjs       # 生成插件标识（分类色 + 关键词字形 + 哈希色相）
 ```
 
 ## 发版 / Publishing

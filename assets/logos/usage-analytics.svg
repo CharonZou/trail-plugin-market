@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="用量与统计 插件标识">
+  <rect width="840" height="250" fill="#fbfbf8"/>
+  <text x="24" y="30" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#20211c">用量与统计</text>
+  <text x="117" y="30" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#8a8b80">12</text>
+<g>
+    <defs><linearGradient id="glzh69" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56bdd2"/><stop offset="1" stop-color="#2e70a3"/></linearGradient></defs>
+    <rect x="24" y="46" width="40" height="40" rx="10.4" fill="url(#glzh69)"/>
+    <g transform="translate(33 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.5V8M15 3.5V8M6 8h12v3a6 6 0 0 1-12 0zM12 17v3.5"/></g>
+  </g>
+    <text x="76" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Token 用量分析</text>
+    <text x="76" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.token-insights</text>
+<g>
+    <defs><linearGradient id="g1cc2up5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56b7d2"/><stop offset="1" stop-color="#2e6ba3"/></linearGradient></defs>
+    <rect x="222" y="46" width="40" height="40" rx="10.4" fill="url(#g1cc2up5)"/>
+    <g transform="translate(231 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M8 19.5v-6M12 19.5V8M16 19.5v-9.5"/></g>
+  </g>
+    <text x="274" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">原生用量看板</text>
+    <text x="274" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.muzimu2…</text>
+<g>
+    <defs><linearGradient id="gyywaa1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56b5d2"/><stop offset="1" stop-color="#2e69a3"/></linearGradient></defs>
+    <rect x="420" y="46" width="40" height="40" rx="10.4" fill="url(#gyywaa1)"/>
+    <g transform="translate(429 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M8 19.5v-6M12 19.5V8M16 19.5v-9.5"/></g>
+  </g>
+    <text x="472" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">会话用量</text>
+    <text x="472" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">cc.mcii.session-u…</text>
+<g>
+    <defs><linearGradient id="gxouw41" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56b5d2"/><stop offset="1" stop-color="#2e69a3"/></linearGradient></defs>
+    <rect x="618" y="46" width="40" height="40" rx="10.4" fill="url(#gxouw41)"/>
+    <g transform="translate(627 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M8 19.5v-6M12 19.5V8M16 19.5v-9.5"/></g>
+  </g>
+    <text x="670" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">订阅额度</text>
+    <text x="670" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.czp0312…</text>
+<g>
+    <defs><linearGradient id="gb9we0f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56bfd2"/><stop offset="1" stop-color="#2e72a3"/></linearGradient></defs>
+    <rect x="24" y="108" width="40" height="40" rx="10.4" fill="url(#gb9we0f)"/>
+    <g transform="translate(33 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M8 19.5v-6M12 19.5V8M16 19.5v-9.5"/></g>
+  </g>
+    <text x="76" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">会话用量增强版</text>
+    <text x="76" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.new-beg…</text>
+<g>
+    <defs><linearGradient id="gjg442r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56bdd2"/><stop offset="1" stop-color="#2e70a3"/></linearGradient></defs>
+    <rect x="222" y="108" width="40" height="40" rx="10.4" fill="url(#gjg442r)"/>
+    <g transform="translate(231 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M8 19.5v-6M12 19.5V8M16 19.5v-9.5"/></g>
+  </g>
+    <text x="274" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">用量统计</text>
+    <text x="274" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.techd81…</text>
+<g>
+    <defs><linearGradient id="gylax31" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56a4d2"/><stop offset="1" stop-color="#2e59a3"/></linearGradient></defs>
+    <rect x="420" y="108" width="40" height="40" rx="10.4" fill="url(#gylax31)"/>
+    <g transform="translate(429 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M8 19.5v-6M12 19.5V8M16 19.5v-9.5"/></g>
+  </g>
+    <text x="472" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Token用量统计</text>
+    <text x="472" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">bone.token.statis…</text>
+<g>
+    <defs><linearGradient id="gf19kyr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56b3d2"/><stop offset="1" stop-color="#2e67a3"/></linearGradient></defs>
+    <rect x="618" y="108" width="40" height="40" rx="10.4" fill="url(#gf19kyr)"/>
+    <g transform="translate(627 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M8 19.5v-6M12 19.5V8M16 19.5v-9.5"/></g>
+  </g>
+    <text x="670" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">OpenCode 额度</text>
+    <text x="670" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.caopeng…</text>
+<g>
+    <defs><linearGradient id="g1he9iq5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56abd2"/><stop offset="1" stop-color="#2e5fa3"/></linearGradient></defs>
+    <rect x="24" y="170" width="40" height="40" rx="10.4" fill="url(#g1he9iq5)"/>
+    <g transform="translate(33 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M8 19.5v-6M12 19.5V8M16 19.5v-9.5"/></g>
+  </g>
+    <text x="76" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Session Usage T…</text>
+    <text x="76" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">com.dragonnahs.se…</text>
+<g>
+    <defs><linearGradient id="g1b588jr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9c56d2"/><stop offset="1" stop-color="#902ea3"/></linearGradient></defs>
+    <rect x="222" y="170" width="40" height="40" rx="10.4" fill="url(#g1b588jr)"/>
+    <g transform="translate(231 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="274" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">cline使用与上游选择</text>
+    <text x="274" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.moyunli…</text>
+<g>
+    <defs><linearGradient id="g10ucbcy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56c6d2"/><stop offset="1" stop-color="#2e78a3"/></linearGradient></defs>
+    <rect x="420" y="170" width="40" height="40" rx="10.4" fill="url(#g10ucbcy)"/>
+    <g transform="translate(429 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h8.5A3.5 3.5 0 0 1 17 8v11.5H8.5A3.5 3.5 0 0 1 5 16zM5 16a3 3 0 0 1 3-3h9"/></g>
+  </g>
+    <text x="472" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">点灯人</text>
+    <text x="472" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.igniter</text>
+<g>
+    <defs><linearGradient id="g12gjvzd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5668d2"/><stop offset="1" stop-color="#3c2ea3"/></linearGradient></defs>
+    <rect x="618" y="170" width="40" height="40" rx="10.4" fill="url(#g12gjvzd)"/>
+    <g transform="translate(627 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H4zM9.5 20h5M12 16v4"/></g>
+  </g>
+    <text x="670" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">pi-desktop-traj…</text>
+    <text x="670" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.pi-trajecto…</text>
+</svg>

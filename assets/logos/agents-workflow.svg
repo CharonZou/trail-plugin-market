@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="436" viewBox="0 0 840 436" role="img" aria-label="智能体与工作流 插件标识">
+  <rect width="840" height="436" fill="#fbfbf8"/>
+  <text x="24" y="30" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#20211c">智能体与工作流</text>
+  <text x="151" y="30" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#8a8b80">22</text>
+<g>
+    <defs><linearGradient id="gi74svj" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6256d2"/><stop offset="1" stop-color="#592ea3"/></linearGradient></defs>
+    <rect x="24" y="46" width="40" height="40" rx="10.4" fill="url(#gi74svj)"/>
+    <g transform="translate(33 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h10M5.2 12a2.2 2.2 0 1 0 3.6 0 2.2 2.2 0 1 0-3.6 0M15.2 12a2.2 2.2 0 1 0 3.6 0 2.2 2.2 0 1 0-3.6 0"/></g>
+  </g>
+    <text x="76" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Session Orchest…</text>
+    <text x="76" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.session-orches…</text>
+<g>
+    <defs><linearGradient id="gf8l9hs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9256d2"/><stop offset="1" stop-color="#862ea3"/></linearGradient></defs>
+    <rect x="222" y="46" width="40" height="40" rx="10.4" fill="url(#gf8l9hs)"/>
+    <g transform="translate(231 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5h14a1.8 1.8 0 0 1 1.8 1.8v6.4A1.8 1.8 0 0 1 19 18.5H5a1.8 1.8 0 0 1-1.8-1.8v-6.4A1.8 1.8 0 0 1 5 8.5M12 4.5v4M9.5 16v-1.6M14.5 16v-1.6M9.2 12.3v.1M14.8 12.3v.1"/></g>
+  </g>
+    <text x="274" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Agents Anywhere…</text>
+    <text x="274" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.agents-anywher…</text>
+<g>
+    <defs><linearGradient id="g1712qsd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6856d2"/><stop offset="1" stop-color="#5f2ea3"/></linearGradient></defs>
+    <rect x="420" y="46" width="40" height="40" rx="10.4" fill="url(#g1712qsd)"/>
+    <g transform="translate(429 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5h14a1.8 1.8 0 0 1 1.8 1.8v6.4A1.8 1.8 0 0 1 19 18.5H5a1.8 1.8 0 0 1-1.8-1.8v-6.4A1.8 1.8 0 0 1 5 8.5M12 4.5v4M9.5 16v-1.6M14.5 16v-1.6M9.2 12.3v.1M14.8 12.3v.1"/></g>
+  </g>
+    <text x="472" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">PI Bot</text>
+    <text x="472" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.pi-bot</text>
+<g>
+    <defs><linearGradient id="g1446gek" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8756d2"/><stop offset="1" stop-color="#7c2ea3"/></linearGradient></defs>
+    <rect x="618" y="46" width="40" height="40" rx="10.4" fill="url(#g1446gek)"/>
+    <g transform="translate(627 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.5V8M15 3.5V8M6 8h12v3a6 6 0 0 1-12 0zM12 17v3.5"/></g>
+  </g>
+    <text x="670" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Jev 浏览器代理</text>
+    <text x="670" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.ldzhouq…</text>
+<g>
+    <defs><linearGradient id="gylx15w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7d56d2"/><stop offset="1" stop-color="#722ea3"/></linearGradient></defs>
+    <rect x="24" y="108" width="40" height="40" rx="10.4" fill="url(#gylx15w)"/>
+    <g transform="translate(33 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="76" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">ThinkRail工作流</text>
+    <text x="76" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.thinkrail</text>
+<g>
+    <defs><linearGradient id="gbw9ucw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f56d2"/><stop offset="1" stop-color="#742ea3"/></linearGradient></defs>
+    <rect x="222" y="108" width="40" height="40" rx="10.4" fill="url(#gbw9ucw)"/>
+    <g transform="translate(231 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="274" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Grok 增强</text>
+    <text x="274" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">cn.star.grok-enha…</text>
+<g>
+    <defs><linearGradient id="g1jyzez0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f56d2"/><stop offset="1" stop-color="#652ea3"/></linearGradient></defs>
+    <rect x="420" y="108" width="40" height="40" rx="10.4" fill="url(#g1jyzez0)"/>
+    <g transform="translate(429 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="472" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Agent 项目治理</text>
+    <text x="472" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.tonkic.…</text>
+<g>
+    <defs><linearGradient id="gb0z25n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7556d2"/><stop offset="1" stop-color="#6b2ea3"/></linearGradient></defs>
+    <rect x="618" y="108" width="40" height="40" rx="10.4" fill="url(#gb0z25n)"/>
+    <g transform="translate(627 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5h14a1.8 1.8 0 0 1 1.8 1.8v6.4A1.8 1.8 0 0 1 19 18.5H5a1.8 1.8 0 0 1-1.8-1.8v-6.4A1.8 1.8 0 0 1 5 8.5M12 4.5v4M9.5 16v-1.6M14.5 16v-1.6M9.2 12.3v.1M14.8 12.3v.1"/></g>
+  </g>
+    <text x="670" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Pi-Desktop 机器人</text>
+    <text x="670" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.mobile-remote-…</text>
+<g>
+    <defs><linearGradient id="g1ly8maa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7556d2"/><stop offset="1" stop-color="#6b2ea3"/></linearGradient></defs>
+    <rect x="24" y="170" width="40" height="40" rx="10.4" fill="url(#g1ly8maa)"/>
+    <g transform="translate(33 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h8.5A3.5 3.5 0 0 1 17 8v11.5H8.5A3.5 3.5 0 0 1 5 16zM5 16a3 3 0 0 1 3-3h9"/></g>
+  </g>
+    <text x="76" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">群组房间</text>
+    <text x="76" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.xinzhih…</text>
+<g>
+    <defs><linearGradient id="gb3jxca" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9056d2"/><stop offset="1" stop-color="#842ea3"/></linearGradient></defs>
+    <rect x="222" y="170" width="40" height="40" rx="10.4" fill="url(#gb3jxca)"/>
+    <g transform="translate(231 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="274" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">LLM Superagent</text>
+    <text x="274" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">eskwisit.llm-supe…</text>
+<g>
+    <defs><linearGradient id="g7rlj2o" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8156d2"/><stop offset="1" stop-color="#762ea3"/></linearGradient></defs>
+    <rect x="420" y="170" width="40" height="40" rx="10.4" fill="url(#g7rlj2o)"/>
+    <g transform="translate(429 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h10M5.2 12a2.2 2.2 0 1 0 3.6 0 2.2 2.2 0 1 0-3.6 0M15.2 12a2.2 2.2 0 1 0 3.6 0 2.2 2.2 0 1 0-3.6 0"/></g>
+  </g>
+    <text x="472" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">PI Matt 工作流</text>
+    <text x="472" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.pi-matt-wor…</text>
+<g>
+    <defs><linearGradient id="gn9x88a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8356d2"/><stop offset="1" stop-color="#782ea3"/></linearGradient></defs>
+    <rect x="618" y="170" width="40" height="40" rx="10.4" fill="url(#gn9x88a)"/>
+    <g transform="translate(627 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h8.5A3.5 3.5 0 0 1 17 8v11.5H8.5A3.5 3.5 0 0 1 5 16zM5 16a3 3 0 0 1 3-3h9"/></g>
+  </g>
+    <text x="670" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Goal X 目标管理</text>
+    <text x="670" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.goal-x</text>
+<g>
+    <defs><linearGradient id="ga0suha" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b56d2"/><stop offset="1" stop-color="#702ea3"/></linearGradient></defs>
+    <rect x="24" y="232" width="40" height="40" rx="10.4" fill="url(#ga0suha)"/>
+    <g transform="translate(33 241) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h8.5A3.5 3.5 0 0 1 17 8v11.5H8.5A3.5 3.5 0 0 1 5 16zM5 16a3 3 0 0 1 3-3h9"/></g>
+  </g>
+    <text x="76" y="250" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Neural radar</text>
+    <text x="76" y="267" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">eskwisit.neural-r…</text>
+<g>
+    <defs><linearGradient id="g1lahk6w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6856d2"/><stop offset="1" stop-color="#5f2ea3"/></linearGradient></defs>
+    <rect x="222" y="232" width="40" height="40" rx="10.4" fill="url(#g1lahk6w)"/>
+    <g transform="translate(231 241) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="274" y="250" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">PI Computer Use</text>
+    <text x="274" y="267" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">corripo.computer-…</text>
+<g>
+    <defs><linearGradient id="g1v7ig02" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b56d2"/><stop offset="1" stop-color="#702ea3"/></linearGradient></defs>
+    <rect x="420" y="232" width="40" height="40" rx="10.4" fill="url(#g1v7ig02)"/>
+    <g transform="translate(429 241) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h10M5.2 12a2.2 2.2 0 1 0 3.6 0 2.2 2.2 0 1 0-3.6 0M15.2 12a2.2 2.2 0 1 0 3.6 0 2.2 2.2 0 1 0-3.6 0"/></g>
+  </g>
+    <text x="472" y="250" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Superagent Orch…</text>
+    <text x="472" y="267" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">corripo.superagen…</text>
+<g>
+    <defs><linearGradient id="gkucn89" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8756d2"/><stop offset="1" stop-color="#7c2ea3"/></linearGradient></defs>
+    <rect x="618" y="232" width="40" height="40" rx="10.4" fill="url(#gkucn89)"/>
+    <g transform="translate(627 241) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="670" y="250" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">LLM Council</text>
+    <text x="670" y="267" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">eskwisit.llm-coun…</text>
+<g>
+    <defs><linearGradient id="g1qvqqdg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d56d2"/><stop offset="1" stop-color="#632ea3"/></linearGradient></defs>
+    <rect x="24" y="294" width="40" height="40" rx="10.4" fill="url(#g1qvqqdg)"/>
+    <g transform="translate(33 303) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="76" y="312" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">支线提问</text>
+    <text x="76" y="329" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.linuxda…</text>
+<g>
+    <defs><linearGradient id="gcry3cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a56d2"/><stop offset="1" stop-color="#7e2ea3"/></linearGradient></defs>
+    <rect x="222" y="294" width="40" height="40" rx="10.4" fill="url(#gcry3cg)"/>
+    <g transform="translate(231 303) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="274" y="312" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">别再造史了</text>
+    <text x="274" y="329" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.techd81…</text>
+<g>
+    <defs><linearGradient id="g1uc30iw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6456d2"/><stop offset="1" stop-color="#5b2ea3"/></linearGradient></defs>
+    <rect x="420" y="294" width="40" height="40" rx="10.4" fill="url(#g1uc30iw)"/>
+    <g transform="translate(429 303) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h8.5A3.5 3.5 0 0 1 17 8v11.5H8.5A3.5 3.5 0 0 1 5 16zM5 16a3 3 0 0 1 3-3h9"/></g>
+  </g>
+    <text x="472" y="312" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">PI·侧边栏笔记</text>
+    <text x="472" y="329" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.g1oow.s…</text>
+<g>
+    <defs><linearGradient id="gujsklu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9056d2"/><stop offset="1" stop-color="#842ea3"/></linearGradient></defs>
+    <rect x="618" y="294" width="40" height="40" rx="10.4" fill="url(#gujsklu)"/>
+    <g transform="translate(627 303) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.2a7.8 7.8 0 1 0 0 15.6 7.8 7.8 0 1 0 0-15.6M8.4 12.2l2.5 2.5 4.9-5.2"/></g>
+  </g>
+    <text x="670" y="312" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Test Warden</text>
+    <text x="670" y="329" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">eskwisit.test-war…</text>
+<g>
+    <defs><linearGradient id="g1hi0br3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7956d2"/><stop offset="1" stop-color="#6e2ea3"/></linearGradient></defs>
+    <rect x="24" y="356" width="40" height="40" rx="10.4" fill="url(#g1hi0br3)"/>
+    <g transform="translate(33 365) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="76" y="374" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">World Model (H-…</text>
+    <text x="76" y="391" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">eskwisit.world-mo…</text>
+<g>
+    <defs><linearGradient id="gdmqh9a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a56d2"/><stop offset="1" stop-color="#612ea3"/></linearGradient></defs>
+    <rect x="222" y="356" width="40" height="40" rx="10.4" fill="url(#gdmqh9a)"/>
+    <g transform="translate(231 365) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="274" y="374" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">AGY CLI</text>
+    <text x="274" y="391" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.agy-cli</text>
+</svg>

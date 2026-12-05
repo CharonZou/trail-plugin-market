@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="560" viewBox="0 0 840 560" role="img" aria-label="开发工具 插件标识">
+  <rect width="840" height="560" fill="#fbfbf8"/>
+  <text x="24" y="30" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#20211c">开发工具</text>
+  <text x="100" y="30" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#8a8b80">32</text>
+<g>
+    <defs><linearGradient id="gwan4c4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5692d2"/><stop offset="1" stop-color="#2e47a3"/></linearGradient></defs>
+    <rect x="24" y="46" width="40" height="40" rx="10.4" fill="url(#gwan4c4)"/>
+    <g transform="translate(33 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="76" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">文件管理器</text>
+    <text x="76" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.file-manager</text>
+<g>
+    <defs><linearGradient id="g1rnebk0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#568cd2"/><stop offset="1" stop-color="#2e42a3"/></linearGradient></defs>
+    <rect x="222" y="46" width="40" height="40" rx="10.4" fill="url(#g1rnebk0)"/>
+    <g transform="translate(231 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="274" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Git Lens</text>
+    <text x="274" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.gitlens</text>
+<g>
+    <defs><linearGradient id="gu9onyb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#566ad2"/><stop offset="1" stop-color="#3a2ea3"/></linearGradient></defs>
+    <rect x="420" y="46" width="40" height="40" rx="10.4" fill="url(#gu9onyb)"/>
+    <g transform="translate(429 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="472" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">一体化会话导入</text>
+    <text x="472" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.muzimu2…</text>
+<g>
+    <defs><linearGradient id="g1fdreda" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#568ed2"/><stop offset="1" stop-color="#2e43a3"/></linearGradient></defs>
+    <rect x="618" y="46" width="40" height="40" rx="10.4" fill="url(#g1fdreda)"/>
+    <g transform="translate(627 55) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h8.5A3.5 3.5 0 0 1 17 8v11.5H8.5A3.5 3.5 0 0 1 5 16zM5 16a3 3 0 0 1 3-3h9"/></g>
+  </g>
+    <text x="670" y="64" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">SSH 远程工具</text>
+    <text x="670" y="81" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.remote-tool…</text>
+<g>
+    <defs><linearGradient id="go7loql" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5677d2"/><stop offset="1" stop-color="#2e2ea3"/></linearGradient></defs>
+    <rect x="24" y="108" width="40" height="40" rx="10.4" fill="url(#go7loql)"/>
+    <g transform="translate(33 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="76" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">IDEA-GIT</text>
+    <text x="76" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.liushun…</text>
+<g>
+    <defs><linearGradient id="g64sfwq" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5690d2"/><stop offset="1" stop-color="#2e45a3"/></linearGradient></defs>
+    <rect x="222" y="108" width="40" height="40" rx="10.4" fill="url(#g64sfwq)"/>
+    <g transform="translate(231 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="274" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">侧边终端工具</text>
+    <text x="274" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.terminal</text>
+<g>
+    <defs><linearGradient id="g1jyzez0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f56d2"/><stop offset="1" stop-color="#652ea3"/></linearGradient></defs>
+    <rect x="420" y="108" width="40" height="40" rx="10.4" fill="url(#g1jyzez0)"/>
+    <g transform="translate(429 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="472" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Agent 项目治理</text>
+    <text x="472" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.tonkic.…</text>
+<g>
+    <defs><linearGradient id="g1gvqf7f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#567fd2"/><stop offset="1" stop-color="#2e36a3"/></linearGradient></defs>
+    <rect x="618" y="108" width="40" height="40" rx="10.4" fill="url(#g1gvqf7f)"/>
+    <g transform="translate(627 117) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="670" y="126" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">日志查看器</text>
+    <text x="670" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.log-viewer</text>
+<g>
+    <defs><linearGradient id="g1pjoda5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5677d2"/><stop offset="1" stop-color="#2e2ea3"/></linearGradient></defs>
+    <rect x="24" y="170" width="40" height="40" rx="10.4" fill="url(#g1pjoda5)"/>
+    <g transform="translate(33 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="76" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">PI-Terminal</text>
+    <text x="76" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">cc.fee.pi-termina…</text>
+<g>
+    <defs><linearGradient id="ghu6jv5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#568ad2"/><stop offset="1" stop-color="#2e40a3"/></linearGradient></defs>
+    <rect x="222" y="170" width="40" height="40" rx="10.4" fill="url(#ghu6jv5)"/>
+    <g transform="translate(231 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l7 3v5c0 4.6-3 8-7 9-4-1-7-4.4-7-9v-5zM9 12l2.2 2.2 3.9-4.1"/></g>
+  </g>
+    <text x="274" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">依赖审计</text>
+    <text x="274" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.muzimu2…</text>
+<g>
+    <defs><linearGradient id="g1x1qtso" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5675d2"/><stop offset="1" stop-color="#302ea3"/></linearGradient></defs>
+    <rect x="420" y="170" width="40" height="40" rx="10.4" fill="url(#g1x1qtso)"/>
+    <g transform="translate(429 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="472" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Windows 终端（Con…</text>
+    <text x="472" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.hufangy…</text>
+<g>
+    <defs><linearGradient id="g1gpbik7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5673d2"/><stop offset="1" stop-color="#322ea3"/></linearGradient></defs>
+    <rect x="618" y="170" width="40" height="40" rx="10.4" fill="url(#g1gpbik7)"/>
+    <g transform="translate(627 179) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="670" y="188" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">用 VSCode 打开</text>
+    <text x="670" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.w1ndys.…</text>
+<g>
+    <defs><linearGradient id="g1wefbb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5662d2"/><stop offset="1" stop-color="#422ea3"/></linearGradient></defs>
+    <rect x="24" y="232" width="40" height="40" rx="10.4" fill="url(#g1wefbb)"/>
+    <g transform="translate(33 241) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="76" y="250" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">超级域名侠</text>
+    <text x="76" y="267" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.super-domain-m…</text>
+<g>
+    <defs><linearGradient id="g10snxc8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#569ad2"/><stop offset="1" stop-color="#2e4fa3"/></linearGradient></defs>
+    <rect x="222" y="232" width="40" height="40" rx="10.4" fill="url(#g10snxc8)"/>
+    <g transform="translate(231 241) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="274" y="250" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">MuMu 模拟器工具箱</text>
+    <text x="274" y="267" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">hawchou.mumu-play…</text>
+<g>
+    <defs><linearGradient id="g1b2u8bs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#568ed2"/><stop offset="1" stop-color="#2e43a3"/></linearGradient></defs>
+    <rect x="420" y="232" width="40" height="40" rx="10.4" fill="url(#g1b2u8bs)"/>
+    <g transform="translate(429 241) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="472" y="250" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">SSH 在线管理</text>
+    <text x="472" y="267" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.ssh-manager</text>
+<g>
+    <defs><linearGradient id="grhipx0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#568cd2"/><stop offset="1" stop-color="#2e42a3"/></linearGradient></defs>
+    <rect x="618" y="232" width="40" height="40" rx="10.4" fill="url(#grhipx0)"/>
+    <g transform="translate(627 241) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="670" y="250" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">终端</text>
+    <text x="670" y="267" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.terminal</text>
+<g>
+    <defs><linearGradient id="g1x0t1fo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5662d2"/><stop offset="1" stop-color="#422ea3"/></linearGradient></defs>
+    <rect x="24" y="294" width="40" height="40" rx="10.4" fill="url(#g1x0t1fo)"/>
+    <g transform="translate(33 303) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="76" y="312" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">在浏览器打开仓库</text>
+    <text x="76" y="329" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.w1ndys.…</text>
+<g>
+    <defs><linearGradient id="glzlu2t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#569cd2"/><stop offset="1" stop-color="#2e51a3"/></linearGradient></defs>
+    <rect x="222" y="294" width="40" height="40" rx="10.4" fill="url(#glzlu2t)"/>
+    <g transform="translate(231 303) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.5V8M15 3.5V8M6 8h12v3a6 6 0 0 1-12 0zM12 17v3.5"/></g>
+  </g>
+    <text x="274" y="312" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Mac 文件打开增强（m…</text>
+    <text x="274" y="329" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.mac-file-op…</text>
+<g>
+    <defs><linearGradient id="gh1kcnw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56a4d2"/><stop offset="1" stop-color="#2e59a3"/></linearGradient></defs>
+    <rect x="420" y="294" width="40" height="40" rx="10.4" fill="url(#gh1kcnw)"/>
+    <g transform="translate(429 303) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H4zM9.5 20h5M12 16v4"/></g>
+  </g>
+    <text x="472" y="312" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">打开外部工具</text>
+    <text x="472" y="329" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">mfy.pi-desktop-op…</text>
+<g>
+    <defs><linearGradient id="g1b5ltyy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5664d2"/><stop offset="1" stop-color="#402ea3"/></linearGradient></defs>
+    <rect x="618" y="294" width="40" height="40" rx="10.4" fill="url(#g1b5ltyy)"/>
+    <g transform="translate(627 303) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H4zM9.5 20h5M12 16v4"/></g>
+  </g>
+    <text x="670" y="312" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">一次装到位</text>
+    <text x="670" y="329" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.pi-desktop-…</text>
+<g>
+    <defs><linearGradient id="gtatkev" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5687d2"/><stop offset="1" stop-color="#2e3ea3"/></linearGradient></defs>
+    <rect x="24" y="356" width="40" height="40" rx="10.4" fill="url(#gtatkev)"/>
+    <g transform="translate(33 365) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="76" y="374" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">代码管理</text>
+    <text x="76" y="391" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.source-code…</text>
+<g>
+    <defs><linearGradient id="g1v7ig02" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b56d2"/><stop offset="1" stop-color="#702ea3"/></linearGradient></defs>
+    <rect x="222" y="356" width="40" height="40" rx="10.4" fill="url(#g1v7ig02)"/>
+    <g transform="translate(231 365) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h10M5.2 12a2.2 2.2 0 1 0 3.6 0 2.2 2.2 0 1 0-3.6 0M15.2 12a2.2 2.2 0 1 0 3.6 0 2.2 2.2 0 1 0-3.6 0"/></g>
+  </g>
+    <text x="274" y="374" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Superagent Orch…</text>
+    <text x="274" y="391" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">corripo.superagen…</text>
+<g>
+    <defs><linearGradient id="gbfp987" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5675d2"/><stop offset="1" stop-color="#302ea3"/></linearGradient></defs>
+    <rect x="420" y="356" width="40" height="40" rx="10.4" fill="url(#gbfp987)"/>
+    <g transform="translate(429 365) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="472" y="374" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">AST Lens</text>
+    <text x="472" y="391" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">eskwisit.ast-lens</text>
+<g>
+    <defs><linearGradient id="g1cithmk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5694d2"/><stop offset="1" stop-color="#2e49a3"/></linearGradient></defs>
+    <rect x="618" y="356" width="40" height="40" rx="10.4" fill="url(#g1cithmk)"/>
+    <g transform="translate(627 365) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.9 4.8L18.7 10.7l-4.8 1.9L12 17.4l-1.9-4.8L5.3 10.7l4.8-1.9zM18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+  </g>
+    <text x="670" y="374" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">PiOpt 控制台</text>
+    <text x="670" y="391" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">pi.piopt</text>
+<g>
+    <defs><linearGradient id="g7ddmqe" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#566fd2"/><stop offset="1" stop-color="#362ea3"/></linearGradient></defs>
+    <rect x="24" y="418" width="40" height="40" rx="10.4" fill="url(#g7ddmqe)"/>
+    <g transform="translate(33 427) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="76" y="436" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Git Workbench</text>
+    <text x="76" y="453" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.git-workben…</text>
+<g>
+    <defs><linearGradient id="gujsklu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9056d2"/><stop offset="1" stop-color="#842ea3"/></linearGradient></defs>
+    <rect x="222" y="418" width="40" height="40" rx="10.4" fill="url(#gujsklu)"/>
+    <g transform="translate(231 427) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.2a7.8 7.8 0 1 0 0 15.6 7.8 7.8 0 1 0 0-15.6M8.4 12.2l2.5 2.5 4.9-5.2"/></g>
+  </g>
+    <text x="274" y="436" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Test Warden</text>
+    <text x="274" y="453" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">eskwisit.test-war…</text>
+<g>
+    <defs><linearGradient id="g3vg1r5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#567dd2"/><stop offset="1" stop-color="#2e34a3"/></linearGradient></defs>
+    <rect x="420" y="418" width="40" height="40" rx="10.4" fill="url(#g3vg1r5)"/>
+    <g transform="translate(429 427) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M8 19.5v-6M12 19.5V8M16 19.5v-9.5"/></g>
+  </g>
+    <text x="472" y="436" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">OpenCode Go 额度…</text>
+    <text x="472" y="453" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.realzsy…</text>
+<g>
+    <defs><linearGradient id="gdmqh9a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a56d2"/><stop offset="1" stop-color="#612ea3"/></linearGradient></defs>
+    <rect x="618" y="418" width="40" height="40" rx="10.4" fill="url(#gdmqh9a)"/>
+    <g transform="translate(627 427) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="670" y="436" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">AGY CLI</text>
+    <text x="670" y="453" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.agy-cli</text>
+<g>
+    <defs><linearGradient id="g12gjvzd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5668d2"/><stop offset="1" stop-color="#3c2ea3"/></linearGradient></defs>
+    <rect x="24" y="480" width="40" height="40" rx="10.4" fill="url(#g12gjvzd)"/>
+    <g transform="translate(33 489) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H4zM9.5 20h5M12 16v4"/></g>
+  </g>
+    <text x="76" y="498" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">pi-desktop-traj…</text>
+    <text x="76" y="515" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.pi-trajecto…</text>
+<g>
+    <defs><linearGradient id="g1rkk8q2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5677d2"/><stop offset="1" stop-color="#2e2ea3"/></linearGradient></defs>
+    <rect x="222" y="480" width="40" height="40" rx="10.4" fill="url(#g1rkk8q2)"/>
+    <g transform="translate(231 489) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H4zM9.5 20h5M12 16v4"/></g>
+  </g>
+    <text x="274" y="498" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">PI Blender 桥接</text>
+    <text x="274" y="515" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">io.github.hawchou…</text>
+<g>
+    <defs><linearGradient id="gkt3uvq" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5671d2"/><stop offset="1" stop-color="#342ea3"/></linearGradient></defs>
+    <rect x="420" y="480" width="40" height="40" rx="10.4" fill="url(#gkt3uvq)"/>
+    <g transform="translate(429 489) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h8.5A3.5 3.5 0 0 1 17 8v11.5H8.5A3.5 3.5 0 0 1 5 16zM5 16a3 3 0 0 1 3-3h9"/></g>
+  </g>
+    <text x="472" y="498" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Bone OpenPencil</text>
+    <text x="472" y="515" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">bone.openpencil</text>
+<g>
+    <defs><linearGradient id="gaquykz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5666d2"/><stop offset="1" stop-color="#3e2ea3"/></linearGradient></defs>
+    <rect x="618" y="480" width="40" height="40" rx="10.4" fill="url(#gaquykz)"/>
+    <g transform="translate(627 489) scale(0.9166666666666667)" fill="none" stroke="#ffffff" stroke-width="4.675324675324675" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5h17v14h-17zM7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></g>
+  </g>
+    <text x="670" y="498" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#20211c">Run Deck</text>
+    <text x="670" y="515" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#8a8b80">local.run-deck</text>
+</svg>
