@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "providerId": "official",
-  "catalogId": "pi-plugin-center",
-  "name": "PI-Desktop Official Plugins",
-  "homepage": "https://github.com/vastsa/pi-desktop-plugins",
+  "catalogId": "trail-plugin-market",
+  "name": "Trail 扩展市场",
+  "homepage": "https://github.com/CharonZou/trail-plugin-market",
   "updatedAt": "2026-12-01T07:23:45Z",
   "generatedAt": "2026-12-01T17:56:18.252Z",
   "policyVersion": "2026.10.3",
